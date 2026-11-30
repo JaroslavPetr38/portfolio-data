@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-27T07:07:17Z",
+  "generated": "2026-11-30T07:06:54Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 46,
-  "event_count": 13,
+  "event_count": 3,
   "events": [
     {
       "id": "KOMB_2026-11-26_other_53ef",
@@ -1067,6 +1067,48 @@
       "done": false,
       "created": "2026-11-26",
       "source_url": "http://www.patria.cz/",
+      "auto_generated": true
+    },
+    {
+      "id": "COLT_2026-11-26_earnings_832d",
+      "ticker": "COLT",
+      "type": "earnings",
+      "priority": "high",
+      "sentiment": "positive",
+      "title": "Colt CZ za tři čtvrtletí stoupl zisk meziročně o 43,7 procenta",
+      "text": "Colt CZ vykázal za 9M 2026 výnosy 23,3 mld. Kč (+45,2 % meziročně) a čistý zisk přes 1,9 mld. Kč (+43,7 %). Analytik Patrie hodnotí výsledky jako odpovídající očekáváním; růst skupiny předbíhá růst zisku na akcii.",
+      "date": "2026-11-26",
+      "done": false,
+      "created": "2026-11-30",
+      "source_url": "http://www.patria.cz/zpravodajstvi/7418091/colt-cz-za-tri-ctvrtleti-stoupl-zisk-mezirocne-",
+      "auto_generated": true
+    },
+    {
+      "id": "AT1_2026-11-25_earnings_3d91",
+      "ticker": "AT1",
+      "type": "earnings",
+      "priority": "medium",
+      "sentiment": "positive",
+      "title": "Aroundtown Q3 Earnings Call Highlights",
+      "text": "Aroundtown zvýšil výhled FFO na rok 2026 díky růstu nájmů, zpětnému odkupu akcií a investici do německého rezidenčního LEG. Rostoucí náklady financování část přínosu kompenzují.",
+      "date": "2026-11-25",
+      "done": false,
+      "created": "2026-11-30",
+      "source_url": "https://www.marketbeat.com/instant-alerts/transcript-aroundtown-q3-earnings-call-highlight",
+      "auto_generated": true
+    },
+    {
+      "id": "ALWN_2026-11-27_other_28f9",
+      "ticker": "ALWN",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Jefferies initiates Allwyn at 'hold', flags regulatory risks to growth outlook",
+      "text": "Jefferies zahájilo pokrytí Allwyn doporučením „hold“. Upozorňuje na regulatorní nejistotu u online hazardu v Brazílii a USA, která může omezit růstový výhled.",
+      "date": "2026-11-27",
+      "done": false,
+      "created": "2026-11-30",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-initiates-allwyn-hold-flags-07",
       "auto_generated": true
     }
   ]
