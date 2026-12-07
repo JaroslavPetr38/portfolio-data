@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:10:27.395669+00:00",
+  "generated_at": "2026-12-07T17:22:14.064010+00:00",
   "note": "Seznam všech Item kódů nalezených v 8-K podáních za tento běh. Doplň SEC_ITEM_WHITELIST ve skriptu podle toho, které kódy chceš zahrnout do matches. Prázdný whitelist = nic se nefiltruje podle typu.",
   "item_types_found": {}
 }
