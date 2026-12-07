@@ -1,10 +1,24 @@
 {
-  "generated": "2026-12-04T07:15:00Z",
+  "generated": "2026-12-07T07:20:00Z",
   "source": "claude_routine",
   "run_type": "full",
-  "ticker_count": 57,
+  "ticker_count": 46,
   "event_count": 2,
   "events": [
+    {
+      "id": "MU_2026-12-01_other_eaa9",
+      "ticker": "MU",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "positive",
+      "title": "Micron: dlouhodobé dodávky nad rámec 2031, zpětný odkup akcií od 9. 12.",
+      "text": "Micron na konferenci UBS (1. 12.) uvedl, že vedení očekává v letech 2027–2028 těsnější trh s pamětmi než v 2026; zákazníci se zavázali k dodávkám i po roce 2031. Zpětný odkup z autorizace 35 mld. USD může začít 9. 12. Výsledky FQ1 vyjdou 17. 12.",
+      "date": "2026-12-01",
+      "done": false,
+      "created": "2026-12-07",
+      "source_url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-micron-deals-2031-minimum-prices-beat-margin-highs/cN5TPWKR9Yh",
+      "auto_generated": true
+    },
     {
       "id": "OGI_2026-11-13_risk_alert_6a7c",
       "ticker": "OGI",
@@ -1109,6 +1123,20 @@
       "done": false,
       "created": "2026-12-02",
       "source_url": "http://www.patria.cz/zpravodajstvi/7432089/rozbresk-listopadova-inflace-potvrdila-stabilni-sazby-nbp-do-inflacniho-vyvoje-promluvi-dotace-cen-benzinu.html",
+      "auto_generated": true
+    },
+    {
+      "id": "MACRO_2026-12-02_macro_bbe7",
+      "ticker": null,
+      "type": "macro",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Trhy čekají zvýšení sazby Fedu o 25 b.b. v prosinci",
+      "text": "Podle prosincového výhledu RSM trhy oceňují zvýšení sazby Fedu o 25 b.b. a ECB již letos zvýšila sazby dvakrát. Inflace poháněná energiemi zůstává vysoká (PCE kolem 4 %). Zdroj jde o odhady, rozhodnutí zatím nepadla.",
+      "date": "2026-12-02",
+      "done": false,
+      "created": "2026-12-07",
+      "source_url": "https://www.rsmus.com/insights/economics/global-central-banking-outlook-for-2027",
       "auto_generated": true
     }
   ]
