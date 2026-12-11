@@ -1,53 +1,38 @@
 {
-  "generated_at": "2026-12-10T21:08:01.406183+00:00",
+  "generated_at": "2026-12-11T22:12:50.817561+00:00",
   "note": "Seznam všech Item kódů nalezených v 8-K podáních za tento běh. Doplň SEC_ITEM_WHITELIST ve skriptu podle toho, které kódy chceš zahrnout do matches. Prázdný whitelist = nic se nefiltruje podle typu.",
   "item_types_found": {
     "5.02": {
-      "count": 3,
+      "count": 2,
       "example_tickers": [
-        "AMD",
         "CEG",
         "BWXT"
       ],
       "example_dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10"
       ]
     },
-    "2.05": {
-      "count": 1,
-      "example_tickers": [
-        "MRLN"
-      ],
-      "example_dates": [
-        "2026-12-08"
-      ]
-    },
-    "7.01": {
-      "count": 2,
-      "example_tickers": [
-        "MRLN",
-        "BWXT"
-      ],
-      "example_dates": [
-        "2026-12-08",
-        "2026-12-10"
-      ]
-    },
     "9.01": {
-      "count": 4,
+      "count": 3,
       "example_tickers": [
-        "MRLN",
         "CEG",
         "BWXT",
         "AVGO"
       ],
       "example_dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-09"
+      ]
+    },
+    "7.01": {
+      "count": 1,
+      "example_tickers": [
+        "BWXT"
+      ],
+      "example_dates": [
+        "2026-12-10"
       ]
     },
     "2.02": {
