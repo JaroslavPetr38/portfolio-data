@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-14T07:06:12Z",
+  "generated": "2026-12-15T07:06:00Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 57,
-  "event_count": 8,
+  "event_count": 5,
   "events": [
     {
       "id": "MU_2026-11-23_other_6e63",
@@ -1179,6 +1179,76 @@
       "done": false,
       "created": "2026-12-14",
       "source_url": "http://www.patria.cz/zpravodajstvi/7458713/jedna-stavba-v-zapadni-virginii-pomohla-nasdaqu-klesnout-o-3-.html",
+      "auto_generated": true
+    },
+    {
+      "id": "MU_2026-12-14_analysis_537f",
+      "ticker": "MU",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Micron shares face weaker memory pricing outlook beyond first quarter, says Wedbush",
+      "text": "Wedbush před čtvrtečními výsledky Micronu ponechal doporučení „outperform“, ale snížil cílovou cenu kvůli slabšímu výhledu cen pamětí po 1. čtvrtletí. Výsledky MU vyjdou ve čtvrtek.",
+      "date": "2026-12-14",
+      "done": false,
+      "created": "2026-12-15",
+      "source_url": "https://www.proactiveinvestors.com/companies/news/1103511/micron-shares-face-weaker-memory-pricing-outlook-beyond-first-quarter-says-wedbush-1103511.html?.tsrc=rss",
+      "auto_generated": true
+    },
+    {
+      "id": "ANET_2026-12-14_analysis_e940",
+      "ticker": "ANET",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "positive",
+      "title": "Arista Networks Rises 4% as JPMorgan Adds It to Analyst Focus List With $270 Target",
+      "text": "JPMorgan zařadil Aristu na seznam Analyst Focus List s cílovou cenou 270 USD. Akcie na zprávu vzrostly o 4 %.",
+      "date": "2026-12-14",
+      "done": false,
+      "created": "2026-12-15",
+      "source_url": "https://www.tikr.com/blog/arista-networks-rises-4-as-jpmorgan-adds-it-to-analyst-focus-list-with-270-target?ref=yahoofinance&tlnk=yf-261214-fgc6rr9c&.tsrc=rss",
+      "auto_generated": true
+    },
+    {
+      "id": "WDC_2026-12-14_other_7b58",
+      "ticker": "WDC",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "positive",
+      "title": "Western Digital Stocks Jump 6.99% as a $2 Trillion Memory Forecast Lifts Storage",
+      "text": "Akcie WDC vzrostly o ~7 %, poté co Bank of America zvýšila odhad trhu s pamětmi do roku 2030 na 2 bil. USD a JPMorgan vydala býčí call na paměti. CEO WDC očekává růst cen disků ještě 3–4 čtvrtletí.",
+      "date": "2026-12-14",
+      "done": false,
+      "created": "2026-12-15",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-jump-6-173423834.html?.tsrc=rss",
+      "auto_generated": true
+    },
+    {
+      "id": "MACRO_2026-12-14_macro_aede",
+      "ticker": null,
+      "type": "macro",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "title": "Rozbřesk: ČNB sazby na konci roku nezmění, pro ten příští si ponechá prostor pro další růst otevřený",
+      "text": "ČNB na posledním zasedání roku pravděpodobně sazby nezmění; jestřáb Seidler zvýšení v prosinci v podstatě odmítl. Prostor pro růst sazeb v příštím roce zůstává otevřený.",
+      "date": "2026-12-14",
+      "done": false,
+      "created": "2026-12-15",
+      "source_url": "http://www.patria.cz/zpravodajstvi/7464324/rozbresk-cnb-sazby-na-konci-roku-nezmeni-pro-ten-pristi-si-ponecha-prostor-pro-dalsi-rust-otevreny.html",
+      "auto_generated": true
+    },
+    {
+      "id": "MACRO_2026-12-15_macro_9124",
+      "ticker": null,
+      "type": "macro",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Global central banks set for hawkish year-end rate decisions amid persistent inflation",
+      "text": "ECB má na zasedání 17. 12. podle odhadů zvýšit sazby o 25 b.b. na 2,75 % (třetí zvýšení), inflace v eurozóně činí 3,7 %. Trh počítá s pokračujícím utahováním politiky.",
+      "date": "2026-12-15",
+      "done": false,
+      "created": "2026-12-15",
+      "source_url": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939",
       "auto_generated": true
     }
   ]
