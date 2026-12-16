@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T07:06:00Z",
+  "generated": "2026-12-16T07:20:00Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 57,
@@ -1249,6 +1249,76 @@
       "done": false,
       "created": "2026-12-15",
       "source_url": "https://www.aa.com.tr/en/economy/global-central-banks-set-for-hawkish-year-end-rate-decisions-amid-persistent-inflation/4143939",
+      "auto_generated": true
+    },
+    {
+      "id": "ORCL_2026-12-14_earnings_c129",
+      "ticker": "ORCL",
+      "type": "earnings",
+      "priority": "high",
+      "sentiment": "positive",
+      "title": "Oracle Jumps on Strong Fiscal Q2 Results and Raised Guidance",
+      "text": "ORCL: tržby 2. čtvrtletí 22,1 mld. USD (+38 %), cloud +80 % na 14,3 mld., RPO 638 mld. USD; zvýšen výhled EPS na ≥8,10 USD. Capex 90–95 mld., FCF ve 2. pololetí cca −5 mld. Akcie +9,9 %.",
+      "date": "2026-12-14",
+      "done": false,
+      "created": "2026-12-16",
+      "source_url": "https://www.nasdaq.com/articles/stock-market-today-dec-15-oracle-jumps-strong-fiscal-q2-results-and-raised-guidance",
+      "auto_generated": true
+    },
+    {
+      "id": "OGI_2026-12-15_other_7c61",
+      "ticker": "OGI",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "title": "Organigram to Report Fourth Quarter and Fiscal 2026 Financial Results on December 16th, 2026",
+      "text": "OGI: termín zveřejnění výsledků 4. čtvrtletí a FY2026 posunut na 16. 12. 2026 (dříve uváděno 15. 12.). Akcionáři mají do 21. 12. hlasovat o transakci s Aurora.",
+      "date": "2026-12-15",
+      "done": false,
+      "created": "2026-12-16",
+      "source_url": null,
+      "auto_generated": true
+    },
+    {
+      "id": "AMD_2026-12-14_analysis_66eb",
+      "ticker": "AMD",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "AMD Stocks Move Lower After Bank of America Cuts Target to $550",
+      "text": "Bank of America snížila cílovou cenu AMD ze 700 na 550 USD, ponechala Buy (analytik Arya). Akcie AMD 15. 12. klesly zhruba o 2 % na ~415 USD.",
+      "date": "2026-12-14",
+      "done": false,
+      "created": "2026-12-16",
+      "source_url": "https://www.tradingview.com/news/gurufocus:645d79755094b:0-amd-stocks-move-lower-after-bank-of-america-cuts-target-to-550/",
+      "auto_generated": true
+    },
+    {
+      "id": "VST_2026-12-10_risk_alert_4259",
+      "ticker": "VST",
+      "type": "risk_alert",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Vistra Is Down 23% in 2026. Texas Just Cut 11 GW From Its Data Center Line",
+      "text": "VST: ERCOT po auditu vyřadil 18 projektů (~11,2 GW) z první studie připojení velkých odběrů (datacentra). Akcie VST YTD −23 %; regulátoři audit projednají 17. 12.",
+      "date": "2026-12-10",
+      "done": false,
+      "created": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
+      "auto_generated": true
+    },
+    {
+      "id": "ASML_2026-12-15_risk_alert_2432",
+      "ticker": "ASML",
+      "type": "risk_alert",
+      "priority": "high",
+      "sentiment": "negative",
+      "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
+      "text": "ASML: výbor Sněmovny posunul NDAA (1,15 bil. USD) na plénum; zákon omezuje prodej a servis zařízení v Číně. ASML klesla o ~3 %, Lam o ~4 %. Čína je u Lam 35 % tržeb.",
+      "date": "2026-12-15",
+      "done": false,
+      "created": "2026-12-16",
+      "source_url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/",
       "auto_generated": true
     }
   ]
