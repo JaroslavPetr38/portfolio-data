@@ -1,5 +1,24 @@
 {
-  "generated_at": "2026-12-17T11:49:23.617525+00:00",
+  "generated_at": "2026-12-18T11:30:10.575391+00:00",
   "note": "Seznam všech Item kódů nalezených v 8-K podáních za tento běh. Doplň SEC_ITEM_WHITELIST ve skriptu podle toho, které kódy chceš zahrnout do matches. Prázdný whitelist = nic se nefiltruje podle typu.",
-  "item_types_found": {}
+  "item_types_found": {
+    "2.02": {
+      "count": 1,
+      "example_tickers": [
+        "MU"
+      ],
+      "example_dates": [
+        "2026-12-17"
+      ]
+    },
+    "9.01": {
+      "count": 1,
+      "example_tickers": [
+        "MU"
+      ],
+      "example_dates": [
+        "2026-12-17"
+      ]
+    }
+  }
 }
