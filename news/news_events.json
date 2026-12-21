@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-18T07:05:52Z",
+  "generated": "2026-12-21T07:15:00Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 46,
-  "event_count": 2,
+  "event_count": 3,
   "events": [
     {
       "id": "SEIT_2026-12-17_nav_update_8f79",
@@ -1095,6 +1095,48 @@
       "done": false,
       "created": "2026-12-17",
       "source_url": "http://www.patria.cz/zpravodajstvi/7470170/fed-ceka-dalsi-boj-s-inflaci-eu-a-indie-oteviraji-novou-obchodni-eru-a-g20-jedna-bez-usa.html",
+      "auto_generated": true
+    },
+    {
+      "id": "SNDK_2026-12-18_analysis_2d9a",
+      "ticker": "SNDK",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Why SanDisk Keeps Falling",
+      "text": "Akcie Sandisku v pátek 18. 12. odpoledne klesaly o ~7,6 % po komentářích o tlaku exportních omezení a slabší spotřebitelské poptávky na krátkodobou poptávku po NAND. Wells Fargo snížila cílovou cenu o 39 % na 100 USD.",
+      "date": "2026-12-18",
+      "done": false,
+      "created": "2026-12-21",
+      "source_url": "https://fool.com/investing/2026/12/18/why-sandisk-keeps-falling",
+      "auto_generated": true
+    },
+    {
+      "id": "MU_2026-12-17_earnings_6850",
+      "ticker": "MU",
+      "type": "earnings",
+      "priority": "high",
+      "sentiment": "neutral",
+      "title": "MU Stock Drops 5%: Micron Posts Another Record Quarter But $68B Revenue Outlook And Near-Term Demand Concerns Spook Wall Street",
+      "text": "Micron za fiskální Q1 vykázal rekordní tržby 63,6 mld. USD a EPS 39,93 USD, dividenda 0,15 USD (splatná 13. 1. 2027). Výhled tržeb ~68 mld. USD a obavy z krátkodobé poptávky stáhly akcie o ~5 %.",
+      "date": "2026-12-17",
+      "done": false,
+      "created": "2026-12-21",
+      "source_url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U",
+      "auto_generated": true
+    },
+    {
+      "id": "MACRO_2026-12-18_macro_b47d",
+      "ticker": null,
+      "type": "macro",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "European Central Bank raises rates one last time in 2026",
+      "text": "ECB na prosincovém zasedání znovu zvýšila úrokové sazby; inflace v eurozóně se pohybuje kolem 4 %, tedy dvojnásobku cíle. ING očekává, že ECB nyní zůstane v pauze. Dopad: tlak na akcie citlivé na sazby (REIT, pojišťovny).",
+      "date": "2026-12-18",
+      "done": false,
+      "created": "2026-12-21",
+      "source_url": "https://www.letemps.ch/en/economy/finance/european-central-bank-raises-rates-one-last-time-in-2026",
       "auto_generated": true
     }
   ]
