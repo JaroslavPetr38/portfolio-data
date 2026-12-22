@@ -1,24 +1,10 @@
 {
-  "generated": "2026-12-21T07:15:00Z",
+  "generated": "2026-12-22T07:15:00Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 46,
-  "event_count": 3,
+  "event_count": 4,
   "events": [
-    {
-      "id": "SEIT_2026-12-17_nav_update_8f79",
-      "ticker": "SEIT",
-      "type": "nav_update",
-      "priority": "high",
-      "sentiment": "negative",
-      "title": "SDCL Efficiency Income Trust (LSE:SEIT) (Q2 2027) Earnings Call Highlights: NAV Slides 25% ...",
-      "text": "SEIT: NAV za pololetí klesl o ~25 % na 57,7 p/akcii (vyšší diskontní sazby, nižší ocenění aktiv), EBITDA odolná na 37 mil. Dividendy pozastaveny, protože je nutné splatit 188 mil. RCF. Pro investora zásadní negativum.",
-      "date": "2026-12-17",
-      "done": false,
-      "created": "2026-12-18",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/sdcl-efficiency-income-trust-plc-112018498.html",
-      "auto_generated": true
-    },
     {
       "id": "AMD_2026-12-01_other_c758",
       "ticker": "AMD",
@@ -129,6 +115,34 @@
       "done": false,
       "created": "2026-12-17",
       "source_url": "https://finance.yahoo.com/technology/articles/sealsq-announces-150-0-million-021000997.html?.tsrc=rss",
+      "auto_generated": true
+    },
+    {
+      "id": "SEIT_2026-12-17_nav_update_8f79",
+      "ticker": "SEIT",
+      "type": "nav_update",
+      "priority": "high",
+      "sentiment": "negative",
+      "title": "SDCL Efficiency Income Trust (LSE:SEIT) (Q2 2027) Earnings Call Highlights: NAV Slides 25% ...",
+      "text": "SEIT: NAV za pololetí klesl o ~25 % na 57,7 p/akcii (vyšší diskontní sazby, nižší ocenění aktiv), EBITDA odolná na 37 mil. Dividendy pozastaveny, protože je nutné splatit 188 mil. RCF. Pro investora zásadní negativum.",
+      "date": "2026-12-17",
+      "done": false,
+      "created": "2026-12-18",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/sdcl-efficiency-income-trust-plc-112018498.html",
+      "auto_generated": true
+    },
+    {
+      "id": "MU_2026-12-17_earnings_6850",
+      "ticker": "MU",
+      "type": "earnings",
+      "priority": "high",
+      "sentiment": "neutral",
+      "title": "MU Stock Drops 5%: Micron Posts Another Record Quarter But $68B Revenue Outlook And Near-Term Demand Concerns Spook Wall Street",
+      "text": "Micron za fiskální Q1 vykázal rekordní tržby 63,6 mld. USD a EPS 39,93 USD, dividenda 0,15 USD (splatná 13. 1. 2027). Výhled tržeb ~68 mld. USD a obavy z krátkodobé poptávky stáhly akcie o ~5 %.",
+      "date": "2026-12-17",
+      "done": false,
+      "created": "2026-12-21",
+      "source_url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U",
       "auto_generated": true
     },
     {
@@ -454,34 +468,6 @@
       "auto_generated": true
     },
     {
-      "id": "OGI_2026-12-15_earnings_5e44",
-      "ticker": "OGI",
-      "type": "earnings",
-      "priority": "medium",
-      "sentiment": "neutral",
-      "title": "Organigram to Report Fourth Quarter and Fiscal 2026 Results on December 15, 2026",
-      "text": "Organigram zveřejní výsledky 4. čtvrtletí a fiskálního roku 2026 (období do 30. 9.) v úterý 15. 12. 2026 před otevřením trhu.",
-      "date": "2026-12-15",
-      "done": false,
-      "created": "2026-12-10",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/organigram-report-fourth-quarter-fiscal-000000400.html",
-      "auto_generated": true
-    },
-    {
-      "id": "LAES_2026-12-02_other_15a8",
-      "ticker": "LAES",
-      "type": "other",
-      "priority": "low",
-      "sentiment": "positive",
-      "title": "SEALSQ zahájila obchodování na Euronext Growth Paris",
-      "text": "SEALSQ oznámila zahájení obchodování na Euronext Growth Paris, akcie jsou tak kotovány duálně na Nasdaq i v Paříži. Společnost očekává posílení svého postavení v Evropě.",
-      "date": "2026-12-02",
-      "done": false,
-      "created": "2026-12-03",
-      "source_url": "https://finance.yahoo.com/technology/articles/sealsq-celebrates-listing-commencement-trading-222000905.html?.tsrc=rss",
-      "auto_generated": true
-    },
-    {
       "id": "LAES_2026-12-10_other_96d6",
       "ticker": "LAES",
       "type": "other",
@@ -538,20 +524,6 @@
       "auto_generated": true
     },
     {
-      "id": "OGI_2026-12-15_other_7c61",
-      "ticker": "OGI",
-      "type": "other",
-      "priority": "medium",
-      "sentiment": "neutral",
-      "title": "Organigram to Report Fourth Quarter and Fiscal 2026 Financial Results on December 16th, 2026",
-      "text": "OGI: termín zveřejnění výsledků 4. čtvrtletí a FY2026 posunut na 16. 12. 2026 (dříve uváděno 15. 12.). Akcionáři mají do 21. 12. hlasovat o transakci s Aurora.",
-      "date": "2026-12-15",
-      "done": false,
-      "created": "2026-12-16",
-      "source_url": null,
-      "auto_generated": true
-    },
-    {
       "id": "AMD_2026-12-14_analysis_66eb",
       "ticker": "AMD",
       "type": "analysis",
@@ -566,6 +538,34 @@
       "auto_generated": true
     },
     {
+      "id": "OGI_2026-12-15_earnings_5e44",
+      "ticker": "OGI",
+      "type": "earnings",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "title": "Organigram to Report Fourth Quarter and Fiscal 2026 Results on December 15, 2026",
+      "text": "Organigram zveřejní výsledky 4. čtvrtletí a fiskálního roku 2026 (období do 30. 9.) v úterý 15. 12. 2026 před otevřením trhu.",
+      "date": "2026-12-15",
+      "done": false,
+      "created": "2026-12-10",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/organigram-report-fourth-quarter-fiscal-000000400.html",
+      "auto_generated": true
+    },
+    {
+      "id": "OGI_2026-12-15_other_7c61",
+      "ticker": "OGI",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "title": "Organigram to Report Fourth Quarter and Fiscal 2026 Financial Results on December 16th, 2026",
+      "text": "OGI: termín zveřejnění výsledků 4. čtvrtletí a FY2026 posunut na 16. 12. 2026 (dříve uváděno 15. 12.). Akcionáři mají do 21. 12. hlasovat o transakci s Aurora.",
+      "date": "2026-12-15",
+      "done": false,
+      "created": "2026-12-16",
+      "source_url": null,
+      "auto_generated": true
+    },
+    {
       "id": "OGI_2026-12-15_other_6476",
       "ticker": "OGI",
       "type": "other",
@@ -577,6 +577,34 @@
       "done": false,
       "created": "2026-12-17",
       "source_url": "https://finance.yahoo.com/markets/stocks/articles/organigram-aurora-shareholders-reminded-vote-213000484.html?.tsrc=rss",
+      "auto_generated": true
+    },
+    {
+      "id": "LAES_2026-12-02_other_15a8",
+      "ticker": "LAES",
+      "type": "other",
+      "priority": "low",
+      "sentiment": "positive",
+      "title": "SEALSQ zahájila obchodování na Euronext Growth Paris",
+      "text": "SEALSQ oznámila zahájení obchodování na Euronext Growth Paris, akcie jsou tak kotovány duálně na Nasdaq i v Paříži. Společnost očekává posílení svého postavení v Evropě.",
+      "date": "2026-12-02",
+      "done": false,
+      "created": "2026-12-03",
+      "source_url": "https://finance.yahoo.com/technology/articles/sealsq-celebrates-listing-commencement-trading-222000905.html?.tsrc=rss",
+      "auto_generated": true
+    },
+    {
+      "id": "KOMB_2026-12-21_other_2c18",
+      "ticker": "KOMB",
+      "type": "other",
+      "priority": "low",
+      "sentiment": "neutral",
+      "title": "Komerční banka, a.s.: Oznámení o nominaci kandidátky na členku představenstva Komerční banky, a. s.",
+      "text": "Komerční banka zveřejnila oznámení o nominaci kandidátky na členku představenstva. Jde o personální změnu ve vedení banky; jméno kandidátky se z dostupného výtahu zprávy nepodařilo zjistit.",
+      "date": "2026-12-21",
+      "done": false,
+      "created": "2026-12-22",
+      "source_url": "http://www.patria.cz/zpravodajstvi/7481667/komercni-banka-as-oznameni-o-nominaci-kandidatky-na-clenku-predstavenstva-komercni-banky-a-s.html",
       "auto_generated": true
     },
     {
@@ -661,6 +689,34 @@
       "done": false,
       "created": "2026-12-16",
       "source_url": "https://247wallst.com/investing/2026/12/15/asml-and-lam-research-stock-fall-as-congress-moves-to-curb-chip-equipment-sales-to-china/",
+      "auto_generated": true
+    },
+    {
+      "id": "VST_2026-12-21_other_91d0",
+      "ticker": "VST",
+      "type": "other",
+      "priority": "high",
+      "sentiment": "positive",
+      "title": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+      "text": "Vistra, Amazon a X-energy prověří výstavbu až 12 malých reaktorů (960 MW) u elektrárny Beaver Valley. Amazon projekt financuje a podepsal 20letý odběr ze stávající elektrárny (téměř 1 900 MW). Akcie Vistry během dne rostly o 5,6 %.",
+      "date": "2026-12-21",
+      "done": false,
+      "created": "2026-12-22",
+      "source_url": "https://finance.yahoo.com/energy/articles/vistra-amazon-x-energy-partner-100000909.html",
+      "auto_generated": true
+    },
+    {
+      "id": "ASML_2026-12-21_risk_alert_cd7e",
+      "ticker": "ASML",
+      "type": "risk_alert",
+      "priority": "high",
+      "sentiment": "negative",
+      "title": "House passes AI chip export restrictions, sending bill to Trump’s desk",
+      "text": "Sněmovna USA schválila 331:0 balík exportních kontrol čipů včetně MATCH Act a poslala ho prezidentovi. Návrh míří na dodávky a servis litografie ASML v Číně; JPMorgan dříve odhadl dopad na tržby asi 10 %. Zákon čeká na podpis.",
+      "date": "2026-12-21",
+      "done": false,
+      "created": "2026-12-22",
+      "source_url": "https://www.yahoo.com/news/politics/articles/house-passes-ai-chip-export-213435422.html",
       "auto_generated": true
     },
     {
@@ -818,6 +874,20 @@
       "auto_generated": true
     },
     {
+      "id": "CEG_2026-12-09_other_a134",
+      "ticker": "CEG",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "title": "Constellation Appoints Daniel L. Eggers as President and Chief Operating Officer",
+      "text": "Constellation Energy jmenovala Daniela Eggerse prezidentem a COO; k tomu podala 8-K (Item 5.02) o změně vedení. Jde o změnu v nejvyšším managementu společnosti.",
+      "date": "2026-12-09",
+      "done": false,
+      "created": "2026-12-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
+      "auto_generated": true
+    },
+    {
       "id": "BWXT_2026-12-10_other_29c4",
       "ticker": "BWXT",
       "type": "other",
@@ -832,31 +902,17 @@
       "auto_generated": true
     },
     {
-      "id": "ORCL_2026-12-14_earnings_f70e",
-      "ticker": "ORCL",
-      "type": "earnings",
-      "priority": "low",
-      "sentiment": "neutral",
-      "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
-      "text": "Oracle zveřejní výsledky 2. čtvrtletí fiskálního roku 2027 v pondělí 14. 12. po uzavření trhu. Telekonference se koná v 16:00 centrálního času.",
-      "date": "2026-12-14",
-      "done": false,
-      "created": "2026-12-08",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/oracle-sets-date-second-quarter-130000818.html",
-      "auto_generated": true
-    },
-    {
-      "id": "CEG_2026-12-09_other_a134",
-      "ticker": "CEG",
-      "type": "other",
+      "id": "VST_2026-12-10_risk_alert_4259",
+      "ticker": "VST",
+      "type": "risk_alert",
       "priority": "medium",
-      "sentiment": "neutral",
-      "title": "Constellation Appoints Daniel L. Eggers as President and Chief Operating Officer",
-      "text": "Constellation Energy jmenovala Daniela Eggerse prezidentem a COO; k tomu podala 8-K (Item 5.02) o změně vedení. Jde o změnu v nejvyšším managementu společnosti.",
-      "date": "2026-12-09",
+      "sentiment": "negative",
+      "title": "Vistra Is Down 23% in 2026. Texas Just Cut 11 GW From Its Data Center Line",
+      "text": "VST: ERCOT po auditu vyřadil 18 projektů (~11,2 GW) z první studie připojení velkých odběrů (datacentra). Akcie VST YTD −23 %; regulátoři audit projednají 17. 12.",
+      "date": "2026-12-10",
       "done": false,
-      "created": "2026-12-14",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
+      "created": "2026-12-16",
+      "source_url": "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
       "auto_generated": true
     },
     {
@@ -902,20 +958,6 @@
       "auto_generated": true
     },
     {
-      "id": "VST_2026-12-10_risk_alert_4259",
-      "ticker": "VST",
-      "type": "risk_alert",
-      "priority": "medium",
-      "sentiment": "negative",
-      "title": "Vistra Is Down 23% in 2026. Texas Just Cut 11 GW From Its Data Center Line",
-      "text": "VST: ERCOT po auditu vyřadil 18 projektů (~11,2 GW) z první studie připojení velkých odběrů (datacentra). Akcie VST YTD −23 %; regulátoři audit projednají 17. 12.",
-      "date": "2026-12-10",
-      "done": false,
-      "created": "2026-12-16",
-      "source_url": "https://finance.yahoo.com/energy/articles/vistra-down-23-2026-texas-205033050.html",
-      "auto_generated": true
-    },
-    {
       "id": "QCOM_2026-12-16_other_acff",
       "ticker": "QCOM",
       "type": "other",
@@ -944,6 +986,48 @@
       "auto_generated": true
     },
     {
+      "id": "SNDK_2026-12-18_analysis_2d9a",
+      "ticker": "SNDK",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Why SanDisk Keeps Falling",
+      "text": "Akcie Sandisku v pátek 18. 12. odpoledne klesaly o ~7,6 % po komentářích o tlaku exportních omezení a slabší spotřebitelské poptávky na krátkodobou poptávku po NAND. Wells Fargo snížila cílovou cenu o 39 % na 100 USD.",
+      "date": "2026-12-18",
+      "done": false,
+      "created": "2026-12-21",
+      "source_url": "https://fool.com/investing/2026/12/18/why-sandisk-keeps-falling",
+      "auto_generated": true
+    },
+    {
+      "id": "AVGO_2026-12-21_other_dcb9",
+      "ticker": "AVGO",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "title": "Why Broadcom Is Stepping In as Lenders Tighten the Leash on OpenAI",
+      "text": "Podle Financial Times Broadcom zaručí většinu financování čipu Jalapeño pro OpenAI a pokryl by část ztrát věřitelů při nesplácení. Výše záruky není známa a firmy zprávu nepotvrdily. Pro investora to znamená vyšší úvěrové riziko.",
+      "date": "2026-12-21",
+      "done": false,
+      "created": "2026-12-22",
+      "source_url": "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/",
+      "auto_generated": true
+    },
+    {
+      "id": "ORCL_2026-12-14_earnings_f70e",
+      "ticker": "ORCL",
+      "type": "earnings",
+      "priority": "low",
+      "sentiment": "neutral",
+      "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
+      "text": "Oracle zveřejní výsledky 2. čtvrtletí fiskálního roku 2027 v pondělí 14. 12. po uzavření trhu. Telekonference se koná v 16:00 centrálního času.",
+      "date": "2026-12-14",
+      "done": false,
+      "created": "2026-12-08",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/oracle-sets-date-second-quarter-130000818.html",
+      "auto_generated": true
+    },
+    {
       "id": "MACRO_2026-12-09_macro_8cd3",
       "ticker": null,
       "type": "macro",
@@ -969,20 +1053,6 @@
       "done": false,
       "created": "2026-12-11",
       "source_url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-      "auto_generated": true
-    },
-    {
-      "id": "MACRO_2026-12-17_macro_9cfc",
-      "ticker": null,
-      "type": "macro",
-      "priority": "medium",
-      "sentiment": "negative",
-      "title": "Rozbřesk: ECB dnes přitvrdí, ČNB ponechá sazby beze změny",
-      "text": "ECB měla na posledním zasedání roku 2026 sazby zvýšit, ČNB je podle očekávání ponechá beze změny. Fed v prosinci sazby zvedl a trhy řeší přetrvávající inflaci. Pro investora vyšší sazby = tlak na REITy a dluhové tituly.",
-      "date": "2026-12-17",
-      "done": false,
-      "created": "2026-12-18",
-      "source_url": "http://www.patria.cz/zpravodajstvi/7473363/rozbresk-ecb-dnes-pritvrdi-cnb-ponecha-sazby-beze-zmeny.html",
       "auto_generated": true
     },
     {
@@ -1098,31 +1168,17 @@
       "auto_generated": true
     },
     {
-      "id": "SNDK_2026-12-18_analysis_2d9a",
-      "ticker": "SNDK",
-      "type": "analysis",
+      "id": "MACRO_2026-12-17_macro_9cfc",
+      "ticker": null,
+      "type": "macro",
       "priority": "medium",
       "sentiment": "negative",
-      "title": "Why SanDisk Keeps Falling",
-      "text": "Akcie Sandisku v pátek 18. 12. odpoledne klesaly o ~7,6 % po komentářích o tlaku exportních omezení a slabší spotřebitelské poptávky na krátkodobou poptávku po NAND. Wells Fargo snížila cílovou cenu o 39 % na 100 USD.",
-      "date": "2026-12-18",
-      "done": false,
-      "created": "2026-12-21",
-      "source_url": "https://fool.com/investing/2026/12/18/why-sandisk-keeps-falling",
-      "auto_generated": true
-    },
-    {
-      "id": "MU_2026-12-17_earnings_6850",
-      "ticker": "MU",
-      "type": "earnings",
-      "priority": "high",
-      "sentiment": "neutral",
-      "title": "MU Stock Drops 5%: Micron Posts Another Record Quarter But $68B Revenue Outlook And Near-Term Demand Concerns Spook Wall Street",
-      "text": "Micron za fiskální Q1 vykázal rekordní tržby 63,6 mld. USD a EPS 39,93 USD, dividenda 0,15 USD (splatná 13. 1. 2027). Výhled tržeb ~68 mld. USD a obavy z krátkodobé poptávky stáhly akcie o ~5 %.",
+      "title": "Rozbřesk: ECB dnes přitvrdí, ČNB ponechá sazby beze změny",
+      "text": "ECB měla na posledním zasedání roku 2026 sazby zvýšit, ČNB je podle očekávání ponechá beze změny. Fed v prosinci sazby zvedl a trhy řeší přetrvávající inflaci. Pro investora vyšší sazby = tlak na REITy a dluhové tituly.",
       "date": "2026-12-17",
       "done": false,
-      "created": "2026-12-21",
-      "source_url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U",
+      "created": "2026-12-18",
+      "source_url": "http://www.patria.cz/zpravodajstvi/7473363/rozbresk-ecb-dnes-pritvrdi-cnb-ponecha-sazby-beze-zmeny.html",
       "auto_generated": true
     },
     {
