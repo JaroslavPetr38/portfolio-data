@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-22T07:15:00Z",
+  "generated": "2026-12-23T07:06:38Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 46,
-  "event_count": 4,
+  "event_count": 5,
   "events": [
     {
       "id": "AMD_2026-12-01_other_c758",
@@ -143,6 +143,20 @@
       "done": false,
       "created": "2026-12-21",
       "source_url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U",
+      "auto_generated": true
+    },
+    {
+      "id": "AMD_2026-12-22_risk_alert_ec9f",
+      "ticker": "AMD",
+      "type": "risk_alert",
+      "priority": "high",
+      "sentiment": "negative",
+      "title": "AMD (NASDAQ:AMD) Stock Plunges 6% as US Congress Passes Sweeping China Chip Export Bill",
+      "text": "Akcie AMD 22. 12. uzavřely o 5,8 % níže (475,64 USD) poté, co Kongres schválil zákon zpřísňující vývoz AI čipů do Číny. Zákon míří k podpisu prezidenta a může omezit prodeje AMD v Číně.",
+      "date": "2026-12-22",
+      "done": false,
+      "created": "2026-12-23",
+      "source_url": "https://stocksdownunder.com/amd-stock-plunges-us-china-chip-export-bill/",
       "auto_generated": true
     },
     {
@@ -580,6 +594,20 @@
       "auto_generated": true
     },
     {
+      "id": "MU_2026-12-22_analysis_f8ec",
+      "ticker": "MU",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Micron Technology (NASDAQ:MU) Shares Down 3.3% on Analyst Downgrade",
+      "text": "GF Securities snížila doporučení pro Micron z „koupit“ na „držet“. Akcie 22. 12. klesaly o 3,3 % (773,91 USD), tlačila je i nová americká omezení vývozu čipů do Číny.",
+      "date": "2026-12-22",
+      "done": false,
+      "created": "2026-12-23",
+      "source_url": "https://www.marketbeat.com/instant-alerts/price-micron-technology-nasdaq-mu-shares-down-33-on-analyst-downgrade-2026-12-22/",
+      "auto_generated": true
+    },
+    {
       "id": "LAES_2026-12-02_other_15a8",
       "ticker": "LAES",
       "type": "other",
@@ -1011,6 +1039,48 @@
       "done": false,
       "created": "2026-12-22",
       "source_url": "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/",
+      "auto_generated": true
+    },
+    {
+      "id": "BWXT_2026-12-22_other_9856",
+      "ticker": "BWXT",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "positive",
+      "title": "BWXT buyback adds $375 million after $347.6 million spent",
+      "text": "Představenstvo BWXT schválilo zpětný odkup akcií až za 375 mil. USD. V listopadu a prosinci firma odkoupila akcie za 347,6 mil. USD a dokončila tak předchozí program za 500 mil. USD.",
+      "date": "2026-12-22",
+      "done": false,
+      "created": "2026-12-23",
+      "source_url": "https://trendandticker.com/news/markets/industrials/2026-12-22/bwx-technologies-bwxt-new-375-million-buyback",
+      "auto_generated": true
+    },
+    {
+      "id": "ASML_2026-12-22_risk_alert_79ca",
+      "ticker": "ASML",
+      "type": "risk_alert",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "text": "ASML varovala, že zákon MATCH Act může omezit servis jejích strojů v Číně a prohloubit nedostatek čipů. Akcie v USA 22. 12. klesly o 4,2 %. Plán zvýšit v roce 2027 kapacitu DUV o 30 % firma potvrdila.",
+      "date": "2026-12-22",
+      "done": false,
+      "created": "2026-12-23",
+      "source_url": "https://cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "auto_generated": true
+    },
+    {
+      "id": "VST_2026-12-22_analysis_10ea",
+      "ticker": "VST",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "positive",
+      "title": "What's Going On With Vistra Stock Tuesday?",
+      "text": "BMO zvýšila cílovou cenu Vistry na 201 USD a BofA na 215 USD po dohodě s Amazonem o 20letém odběru 1 872 MW jaderné energie od roku 2027. Akcie po oznámení v pondělí posílily o 6,3 %.",
+      "date": "2026-12-22",
+      "done": false,
+      "created": "2026-12-23",
+      "source_url": "https://www.benzinga.com/markets/large-cap/26/12/64366600/whats-going-on-with-vistra-stock-tuesday",
       "auto_generated": true
     },
     {
