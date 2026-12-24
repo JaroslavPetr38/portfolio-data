@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23T07:06:38Z",
+  "generated": "2026-12-24T07:07:14Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 46,
-  "event_count": 5,
+  "event_count": 8,
   "events": [
     {
       "id": "AMD_2026-12-01_other_c758",
@@ -157,6 +157,48 @@
       "done": false,
       "created": "2026-12-23",
       "source_url": "https://stocksdownunder.com/amd-stock-plunges-us-china-chip-export-bill/",
+      "auto_generated": true
+    },
+    {
+      "id": "CLNN_2026-12-22_other_8b9c",
+      "ticker": "CLNN",
+      "type": "other",
+      "priority": "high",
+      "sentiment": "positive",
+      "title": "Clene (NASDAQ: CLNN) wins FDA priority review for its ALS drug candidate",
+      "text": "FDA přijala žádost o CNM-Au8 na ALS s prioritním posouzením, termín rozhodnutí 9. 6. 2027. Clene zároveň upsala akcie za cca 22 mil. USD po 4,60 USD. Výsledkem jsou nové peníze, ale i ředění.",
+      "date": "2026-12-22",
+      "done": false,
+      "created": "2026-12-24",
+      "source_url": "https://www.thelincolnianonline.com/2026/12/22/clene-nasdaq-clnn-wins-fda-priority-review-for-its-als-drug-candidate.html",
+      "auto_generated": true
+    },
+    {
+      "id": "OGI_2026-12-23_other_213a",
+      "ticker": "OGI",
+      "type": "other",
+      "priority": "high",
+      "sentiment": "positive",
+      "title": "Aurora Shareholders Approve Arrangement with Organigram; Election Deadline Set for December 30, 2026",
+      "text": "Akcionáři Aurory schválili převzetí Organigramem. Akcionáři Organigramu podpořili vydání akcií 95,48 % hlasů. Držitelé Aurory volí formu protiplnění do 30. 12. Transakce se tím posouvá k dokončení.",
+      "date": "2026-12-23",
+      "done": false,
+      "created": "2026-12-24",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001620737/000162828026081183/reportonvotingresultsdated.htm",
+      "auto_generated": true
+    },
+    {
+      "id": "AMD_2026-12-23_other_5be9",
+      "ticker": "AMD",
+      "type": "other",
+      "priority": "high",
+      "sentiment": "positive",
+      "title": "Trump calls unanimous chip export bill a trade war risk, with veto decision due by January 1",
+      "text": "Trump varoval, že zákon o vývozu čipů do Číny může vyvolat obchodní válku, a naznačil možné veto. Rozhodnout má podle zdroje do 1. 1. Kongres ho schválil jednomyslně, veto lze přehlasovat 2/3.",
+      "date": "2026-12-23",
+      "done": false,
+      "created": "2026-12-24",
+      "source_url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
       "auto_generated": true
     },
     {
@@ -608,6 +650,20 @@
       "auto_generated": true
     },
     {
+      "id": "CLNN_2026-12-23_analysis_b0d7",
+      "ticker": "CLNN",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "title": "CLNN Maintained by D. Boral Capital, PT Raised to $15",
+      "text": "D. Boral Capital zvýšil cílovou cenu Clene z 8 na 15 USD (Buy). HC Wainwright ponechal Buy, ale snížil cíl z 31 na 23 USD. Oba cíle leží výrazně nad cenou úpisu 4,60 USD.",
+      "date": "2026-12-23",
+      "done": false,
+      "created": "2026-12-24",
+      "source_url": "https://www.gurufocus.com/news/9269070/clnn-maintained-by-d-boral-capital-pt-raised-to-15",
+      "auto_generated": true
+    },
+    {
       "id": "LAES_2026-12-02_other_15a8",
       "ticker": "LAES",
       "type": "other",
@@ -633,6 +689,20 @@
       "done": false,
       "created": "2026-12-22",
       "source_url": "http://www.patria.cz/zpravodajstvi/7481667/komercni-banka-as-oznameni-o-nominaci-kandidatky-na-clenku-predstavenstva-komercni-banky-a-s.html",
+      "auto_generated": true
+    },
+    {
+      "id": "AMD_2026-12-23_analysis_db7e",
+      "ticker": "AMD",
+      "type": "analysis",
+      "priority": "low",
+      "sentiment": "positive",
+      "title": "Advanced Micro Devices (NASDAQ:AMD) Stock Jumps 2.5% After Analyst Upgrade",
+      "text": "Mizuho zvýšil cílovou cenu AMD z 610 na 620 USD. Krok přišel den po propadu akcií o 5,8 % kvůli exportnímu zákonu. Banka tak i přes regulatorní riziko nadále vidí prostor k růstu.",
+      "date": "2026-12-23",
+      "done": false,
+      "created": "2026-12-24",
+      "source_url": "https://www.marketbeat.com/instant-alerts/price-advanced-micro-devices-nasdaq-amd-stock-jumps-25-after-analyst-upgrade-2026-12-23/",
       "auto_generated": true
     },
     {
@@ -1084,6 +1154,34 @@
       "auto_generated": true
     },
     {
+      "id": "ASML_2026-12-23_risk_alert_ad5d",
+      "ticker": "ASML",
+      "type": "risk_alert",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "text": "ASML chystá lobbing proti americkému zákonu, který by omezil prodej i servis části jejích strojů v Číně. Firma varuje, že by to mohlo prohloubit nedostatek čipů. Zákon čeká na podpis či veto Trumpa.",
+      "date": "2026-12-23",
+      "done": false,
+      "created": "2026-12-24",
+      "source_url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "auto_generated": true
+    },
+    {
+      "id": "AVGO_2026-12-23_analysis_f158",
+      "ticker": "AVGO",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "positive",
+      "title": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
+      "text": "Erste Group zvýšila doporučení pro Broadcom z Hold na Buy, cílovou cenu neuvedla. Pro investory jde o podporu titulu po úterním výprodeji čipových akcií.",
+      "date": "2026-12-23",
+      "done": false,
+      "created": "2026-12-24",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html?.tsrc=rss",
+      "auto_generated": true
+    },
+    {
       "id": "ORCL_2026-12-14_earnings_f70e",
       "ticker": "ORCL",
       "type": "earnings",
@@ -1095,6 +1193,20 @@
       "done": false,
       "created": "2026-12-08",
       "source_url": "https://finance.yahoo.com/markets/stocks/articles/oracle-sets-date-second-quarter-130000818.html",
+      "auto_generated": true
+    },
+    {
+      "id": "QCOM_2026-12-23_analysis_bbf1",
+      "ticker": "QCOM",
+      "type": "analysis",
+      "priority": "low",
+      "sentiment": "positive",
+      "title": "Qualcomm (NASDAQ:QCOM) Shares Up 1.5% After Analyst Upgrade",
+      "text": "Tigress Financial zvýšil cílovou cenu Qualcommu z 280 na 285 USD a potvrdil doporučení Buy. Akcie po zprávě rostly o 1,5 % na 164,19 USD.",
+      "date": "2026-12-23",
+      "done": false,
+      "created": "2026-12-24",
+      "source_url": "https://www.marketbeat.com/instant-alerts/price-qualcomm-nasdaq-qcom-shares-up-15-after-analyst-upgrade-2026-12-23/",
       "auto_generated": true
     },
     {
