@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T07:06:47Z",
+  "generated": "2026-12-28T07:07:07Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 46,
@@ -185,6 +185,20 @@
       "done": false,
       "created": "2026-12-24",
       "source_url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
+      "auto_generated": true
+    },
+    {
+      "id": "AMD_2026-12-27_risk_alert_9068",
+      "ticker": "AMD",
+      "type": "risk_alert",
+      "priority": "high",
+      "sentiment": "negative",
+      "title": "NVDA, AMD, INTC Stocks Slide As Trump Lets China Chip Bill Become Law Without His Signature",
+      "text": "Trump 27. 12. oznámil, že zákon o vývozu čipů do Číny nepodepíše, ale ani nevetuje, takže začne platit bez podpisu (zdroje uvádějí 1.–2. 1.). Akcie AMD v prodlouženém obchodování klesly o více než 2 %. Zákon omezuje prodej pokročilých AI čipů do Číny.",
+      "date": "2026-12-27",
+      "done": false,
+      "created": "2026-12-28",
+      "source_url": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM",
       "auto_generated": true
     },
     {
@@ -1067,6 +1081,20 @@
       "done": false,
       "created": "2026-12-21",
       "source_url": "https://www.letemps.ch/en/economy/finance/european-central-bank-raises-rates-one-last-time-in-2026",
+      "auto_generated": true
+    },
+    {
+      "id": "MACRO_2026-12-28_macro_296d",
+      "ticker": null,
+      "type": "macro",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+      "text": "Asijské akcie v pondělí oslabily po zprávě, že americký zákon omezující vývoz AI čipů do Číny začne platit. Kospi klesl o 1,6 % na 5 160,35 b., Hang Seng asi o 1 %, futures na S&P 500 o 0,3 %. Pod tlakem jsou hlavně technologické tituly.",
+      "date": "2026-12-28",
+      "done": false,
+      "created": "2026-12-28",
+      "source_url": "https://www.thetelegraph.com/news/world/article/asian-shares-and-us-futures-slip-while-oil-22599324.php",
       "auto_generated": true
     }
   ]
