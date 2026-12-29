@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T07:07:07Z",
+  "generated": "2026-12-29T07:07:08Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 46,
@@ -199,6 +199,20 @@
       "done": false,
       "created": "2026-12-28",
       "source_url": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM",
+      "auto_generated": true
+    },
+    {
+      "id": "LAES_2026-12-28_other_4bf5",
+      "ticker": "LAES",
+      "type": "other",
+      "priority": "high",
+      "sentiment": "negative",
+      "title": "SEALSQ stock falls on $150M capital allocation plan for 2027",
+      "text": "SEALSQ vyčlenila na rok 2027 150 mil. USD: 100 mil. na expanzi výroby v USA a 50 mil. na kvantové investice a akvizice. Likvidita má zůstat asi 430 mil. USD. Akcie v předobchodní fázi klesly o 6,4 %. Plán přichází krátce po prosincové emisi akcií za 150 mil. USD.",
+      "date": "2026-12-28",
+      "done": false,
+      "created": "2026-12-29",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/sealsq-stock-falls-150m-capital-140510920.html",
       "auto_generated": true
     },
     {
@@ -1095,6 +1109,20 @@
       "done": false,
       "created": "2026-12-28",
       "source_url": "https://www.thetelegraph.com/news/world/article/asian-shares-and-us-futures-slip-while-oil-22599324.php",
+      "auto_generated": true
+    },
+    {
+      "id": "MACRO_2026-12-28_macro_e525",
+      "ticker": null,
+      "type": "macro",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "THE CLOSING BELL: US stocks slip following US strikes on Cuba, pullback in big tech stocks",
+      "text": "USA 28. 12. zaútočily na kubánský dronový a raketový program. S&P 500 klesl o 0,2 % na 7 418,97 b., Nasdaq o 0,4 % na 25 090,63 b. a Dow o 0,1 %. Oslabily hlavně velké technologické firmy a cestovní tituly; indexy umazaly většinu úvodních ztrát.",
+      "date": "2026-12-28",
+      "done": false,
+      "created": "2026-12-29",
+      "source_url": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
       "auto_generated": true
     }
   ]
