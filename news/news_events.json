@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-29T07:07:08Z",
+  "generated": "2026-12-30T07:07:30Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 46,
-  "event_count": 2,
+  "event_count": 3,
   "events": [
     {
       "id": "MU_2026-12-07_analysis_7a7f",
@@ -552,6 +552,20 @@
       "auto_generated": true
     },
     {
+      "id": "MU_2026-12-29_analysis_b65d",
+      "ticker": "MU",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls",
+      "text": "TrendForce čeká v 1Q 2027 růst kontraktních cen DRAM jen o 3–8 % (ve 4Q 10–15 %), NAND má o 3–8 % klesnout. Pentagon navíc vyřadil čínského konkurenta CXMT ze seznamu firem napojených na armádu. Micron 29. 12. klesl o 4,5 %, sedmou seanci v řadě.",
+      "date": "2026-12-29",
+      "done": false,
+      "created": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html",
+      "auto_generated": true
+    },
+    {
       "id": "KOMB_2026-12-21_other_2c18",
       "ticker": "KOMB",
       "type": "other",
@@ -916,6 +930,20 @@
       "auto_generated": true
     },
     {
+      "id": "SNDK_2026-12-29_analysis_e8f8",
+      "ticker": "SNDK",
+      "type": "analysis",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "TrendForce Sees Flash Prices Falling Up to 8%. Sandisk Has 56% Exposed",
+      "text": "TrendForce čeká v 1Q 2027 pokles kontraktních cen NAND o 3–8 %. Dotčené spotřebitelské produkty tvořily 56 % posledních čtvrtletních tržeb Sandisku, ceny pro datacentra mají držet. Akcie během seance 29. 12. klesaly o 1–2 %.",
+      "date": "2026-12-29",
+      "done": false,
+      "created": "2026-12-30",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-flash-prices-falling-211937605.html",
+      "auto_generated": true
+    },
+    {
       "id": "ORCL_2026-12-14_earnings_f70e",
       "ticker": "ORCL",
       "type": "earnings",
@@ -1123,6 +1151,20 @@
       "done": false,
       "created": "2026-12-29",
       "source_url": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
+      "auto_generated": true
+    },
+    {
+      "id": "MACRO_2026-12-29_macro_3d7f",
+      "ticker": null,
+      "type": "macro",
+      "priority": "medium",
+      "sentiment": "negative",
+      "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+      "text": "S&P 500 klesl 29. 12. o 0,34 % na 7 393,40 b. a Nasdaq o 0,61 %, tlačily je čipy. Výnos 10letých dluhopisů USA vzrostl na cca 5,06 %, což zatěžuje tituly citlivé na sazby (REIT, mREIT). Zápis z prosincového zasedání Fedu vyjde 30. 12.",
+      "date": "2026-12-29",
+      "done": false,
+      "created": "2026-12-30",
+      "source_url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
       "auto_generated": true
     }
   ]
