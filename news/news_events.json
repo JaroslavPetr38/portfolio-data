@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T07:07:30Z",
+  "generated": "2026-12-31T07:07:08Z",
   "source": "claude_routine",
   "run_type": "full",
   "ticker_count": 46,
@@ -944,6 +944,34 @@
       "auto_generated": true
     },
     {
+      "id": "ASML_2026-12-30_other_1804",
+      "ticker": "ASML",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "positive",
+      "title": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028",
+      "text": "SK Hynix oznámil regulátorovi nákup DUV skenerů od ASML za 9,31 bil. wonů (cca 6,9 mld. USD, 6,53 mld. EUR) s dodáním do konce roku 2028. Navazuje na březnovou objednávku EUV za 11,95 bil. wonů. Pro ASML jde o významnou zakázku při hrozících omezeních prodeje do Číny.",
+      "date": "2026-12-30",
+      "done": false,
+      "created": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html",
+      "auto_generated": true
+    },
+    {
+      "id": "AVGO_2026-12-30_other_4afa",
+      "ticker": "AVGO",
+      "type": "other",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
+      "text": "Podle The Information půjčí Broadcom Oraclu až 15,7 mld. USD na nákup čipů Jalapeño pro OpenAI. Výkazy obou firem úvěr se sazbou 5,5 % uvádějí, protistranu ale nejmenují; k 30. 11. nebyl čerpán. Pro Broadcom to znamená podporu prodeje čipů, ale i vyšší úvěrové riziko.",
+      "date": "2026-12-30",
+      "done": false,
+      "created": "2026-12-31",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html",
+      "auto_generated": true
+    },
+    {
       "id": "ORCL_2026-12-14_earnings_f70e",
       "ticker": "ORCL",
       "type": "earnings",
@@ -997,6 +1025,20 @@
       "done": false,
       "created": "2026-12-11",
       "source_url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+      "auto_generated": true
+    },
+    {
+      "id": "MACRO_2026-12-30_macro_14f9",
+      "ticker": null,
+      "type": "macro",
+      "priority": "high",
+      "sentiment": "negative",
+      "title": "Fed Minutes Reveal \"Almost All\" Participants Favor Further Rate Hikes",
+      "text": "Zápis z prosincového zasedání Fedu: téměř všichni členové čekají další růst sazeb (nyní 4–4,25 %), pár jich připouští i krok nad 25 b.b. S&P 500 klesl 30. 12. o 0,84 % na 7 331,44 b., výnos 10letých dluhopisů USA je kolem 5,09 %. Tlak na REIT a mREIT.",
+      "date": "2026-12-30",
+      "done": false,
+      "created": "2026-12-31",
+      "source_url": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes",
       "auto_generated": true
     },
     {
