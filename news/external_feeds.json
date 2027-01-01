@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-31T13:19:42.268546+00:00",
+  "fetched_at": "2027-01-01T13:51:05.712951+00:00",
   "max_age_hours_filter": 72,
   "sec_item_whitelist_active": false,
   "sources_attempted": {
     "patria": {
       "ok": true,
-      "item_count": 34
+      "item_count": 28
     },
     "sec_edgar": {
       "tickers_checked": 16,
@@ -14,7 +14,7 @@
     },
     "yahoo": {
       "tickers_checked": 57,
-      "item_count": 236
+      "item_count": 227
     },
     "finnhub": {
       "enabled_by_setting": false,
@@ -23,7 +23,7 @@
       "item_count": 0
     }
   },
-  "matched_count": 236,
+  "matched_count": 227,
   "matches": [
     {
       "source": "yahoo",
@@ -41,15 +41,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/bet-piaggio-c-bit-pia-061119307.html?.tsrc=rss",
       "pubDate": "Wed, 30 Dec 2026 06:11:19 +0000",
       "description": "If you had been weighing Piaggio & C on 29 December 2025, you were staring at clashing analyst views on product launches, EV expansion, and the risk that shrinking volumes and rising costs might grind margins down. Investors who held Piaggio & C over the past year are up 28.3%, including dividends. If you were making that call back then, which mattered more in your mind, the promise of new models or the pressure on its core combustion engine business? The easy part of this move is behind...",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "KOMB",
-      "title": "Sat Out Atresmedia (BME:A3M)'s Rally? Here Is What Holders Saw",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sat-atresmedia-bme-a3m-rally-130716021.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:07:16 +0000",
-      "description": "If you had bought Atresmedia Corporación de Medios de Comunicación at the end of December 2025, you were stepping into a fierce debate about whether traditional TV economics could hold up against global streaming giants and rising content costs. Investors who held Atresmedia Corporación de Medios de Comunicación over the past year are up 26.9%, including dividends. With H1 2026 showing higher top line but weaker net margin, were early buyers right to prioritise audience strength over profit...",
       "company_mentioned_in_text": false
     },
     {
@@ -81,20 +72,38 @@
     },
     {
       "source": "yahoo",
-      "matched_ticker": "BATS",
-      "title": "After 11 Deals Like Altria's, 9 Buyers Trailed",
-      "link": "https://www.trefis.com/stock/mo/articles/638144/altria-imperial-offer/2026-12-28?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 16:40:02 +0000",
-      "description": "You probably own Altria, the maker of Marlboro, for its dividend. It pays about $5,700 a year on $100,000 of stock. Now it may buy a British rival, Imperial Brands. After 11 deals like it, 9 buyers trailed the market.",
+      "matched_ticker": "NLY",
+      "title": "Annaly Capital Management (NLY) Dips More Than Broader Market: What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-dips-221503536.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 22:15:03 +0000",
+      "description": "Annaly Capital Management (NLY) closed at $17.1 in the latest trading session, marking a -3.77% move from the prior day.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
-      "matched_ticker": "BATS",
-      "title": "Brokers Suggest Investing in British American Tobacco (BTI): Read This Before Placing a Bet",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-british-american-133004810.html?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 13:30:04 +0000",
-      "description": "According to the average brokerage recommendation (ABR), one should invest in British American Tobacco (BTI). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+      "matched_ticker": "NLY",
+      "title": "Does Annaly Capital Management (NLY) Trade At A Discount To Fair Value?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/does-annaly-capital-management-nly-200910135.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 20:09:10 +0000",
+      "description": "Annaly Capital Management has delivered a 42.6% total return over the past 3 years, even as the share price has been under pressure more recently, which puts a spotlight on whether the business is earning enough on its capital to support where the stock trades today. For an investor looking at income focused financials, the immediate puzzle is how that track record lines up with the returns the company is actually generating on the equity and funding it uses. The 42.6% gain over 3 years has...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "NLY",
+      "title": "Is Annaly Capital Management (NLY) Undervalued Following Its Zacks Value Rating?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-undervalued-180745102.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:07:45 +0000",
+      "description": "Dividend stability and valuation signals after recent rating update Annaly Capital Management (NLY) has drawn fresh attention after a recent Zacks Rank #2 rating with a Value grade of A, spotlighting the stock’s income profile and current valuation setup for investors. Recent headlines around Annaly Capital Management’s dividend and Zacks value rating have arrived during a soft patch for the shares, with the 1-day share price return down 1.66% and the 90-day share price return declining 4.97%...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "NLY",
+      "title": "Can Annaly Sustain Its Attractive Dividend Payouts in 2027?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-sustain-attractive-dividend-payouts-121200407.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 12:12:00 +0000",
+      "description": "Can NLY sustain its $3 dividend in 2027? EAD coverage and a diversified portfolio support payouts, while narrow coverage and modest earnings growth pose risks.",
       "company_mentioned_in_text": true
     },
     {
@@ -118,28 +127,10 @@
     {
       "source": "yahoo",
       "matched_ticker": "NLY",
-      "title": "Should Value Investors Buy Annaly Capital Management (NLY) Stock?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-annaly-capital-134004144.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:40:04 +0000",
-      "description": "Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to underscore strong picks.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "NLY",
       "title": "AGNC Investment Is Down 25% in a Year. Is Its Dividend Yield a Bargain Now?",
       "link": "https://www.tikr.com/blog/agnc-investment-is-down-25-in-a-year-is-its-dividend-yield-a-bargain-now?ref=yahoofinancedividend&tlnk=yf-261230-vqv8xv3g&.tsrc=rss",
       "pubDate": "Wed, 30 Dec 2026 14:22:49 +0000",
       "description": "Key TakeawaysAGNC Investment stock is down 25% over the past year. Nearly all of the fall came after June, when a late-September bond selloff cut its tangible book value 16.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "NLY",
-      "title": "Mortgage Rates Remain High: What Could This Mean for AGNC's Earnings?",
-      "link": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-high-could-125800160.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:58:00 +0000",
-      "description": "AGNC Investment's spread income slips sequentially as book value falls 16.9%. Lower prepayments and portfolio shifts offer some support amid rate volatility.",
       "company_mentioned_in_text": false
     },
     {
@@ -154,10 +145,28 @@
     {
       "source": "yahoo",
       "matched_ticker": "TEP",
+      "title": "DFI Retail Group Holdings (SGX:D01) Stock May Trade At A Discount Following Its 99% Run",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dfi-retail-group-holdings-sgx-160654339.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:06:54 +0000",
+      "description": "DFI Retail Group Holdings has delivered a very strong 3 year return, yet the share price around S$3.48 now puts the spotlight squarely on what investors are paying for its earnings. With that kind of history in the rear-view mirror, the valuation question today is less about past share-price moves and more about how the current earnings profile stacks up against the tag on the stock. Over the past 3 years the stock has gained about 99%, which raises the question of how much of that...",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "TEP",
+      "title": "Notification of Admission of Further Securities to Trading (PRM 1.6.4R) and Total Voting Rights",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/notification-admission-further-securities-trading-160000270.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:00:00 +0000",
+      "description": "Albion Technology & General VCT PLC(the “Company”) Notification of Admission of Further Securities to Trading (PRM 1.6.4R) and Total Voting Rights LEI Code 213800TKJUY376H3KN16 Notification of Admission of Further Securities to Trading (PRM 1.6.4R) Further to the Company's Issue of Equity announcement on 18 December 2026 in respect of the allotment of new Ordinary Shares under the Albion VCTs Prospectus Top Up Offers 2026/2027 and following the admission to trading of those new Ordinary Shares,",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "TEP",
       "title": "Total Voting Rights",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/total-voting-rights-070000776.html?.tsrc=rss",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/total-voting-rights-070000304.html?.tsrc=rss",
       "pubDate": "Thu, 31 Dec 2026 07:00:00 +0000",
-      "description": "31 DECEMBER 2026 NORTHERN 2 VCT PLC TOTAL VOTING RIGHTS In conformity with the Financial Conduct Authority’s Disclosure Guidance and Transparency Rules (the “DTRs”), Northern 2 VCT PLC (the “Company”) notifies the market that the capital of the Company as at 31 December 2026 consisted of 269,937,000 ordinary shares with a nominal value of 5p each. All the ordinary shares have voting rights. The Company does not hold any ordinary shares in treasury. The total number of voting rights in the Compan",
+      "description": "31 DECEMBER 2026 NORTHERN VENTURE TRUST PLCTOTAL VOTING RIGHTS In conformity with the Financial Conduct Authority’s Disclosure Guidance and Transparency Rules (the “DTRs”), Northern Venture Trust PLC (“the Company”) notifies the market that the capital of the Company as at 31 December 2026 consisted of 262,614,952 ordinary shares with a nominal value of 25p each. All the ordinary shares have voting rights. The Company does not hold any ordinary shares in treasury. The total number of voting righ",
       "company_mentioned_in_text": false
     },
     {
@@ -189,399 +198,372 @@
     },
     {
       "source": "yahoo",
-      "matched_ticker": "TEP",
-      "title": "3 UK Defence Stocks In Play As Melrose Industries Draws Takeover Interest",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-uk-defence-stocks-play-110539683.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 11:05:39 +0000",
-      "description": "Foreign bids circling Melrose and its GKN assets have turned the spotlight on UK defence and aerospace stocks, with M&A rumours colliding with political pushback over who should own critical suppliers. That mix of takeover premiums, regulatory risk and a persistent P/E discount to the US is exactly where sharp opportunities and costly traps tend to hide. This article walks through 3 UK-listed defence and aerospace stocks exposed to this news and explains how the same catalyst could help or...",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "OGI",
-      "title": "3 Cannabis Stocks Worth Watching as the Industry Heads Into 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/3-cannabis-stocks-worth-watching-120400110.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:04:00 +0000",
-      "description": "Three cannabis stocks enter 2027 with distinct growth drivers, from a major acquisition and beverage expansion to strong cash generation.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "CRON",
-      "title": "The Open Question Under Altria's Stock Price",
-      "link": "https://www.trefis.com/stock/mo/articles/639264/the-open-question-under-altria-s-stock-price/2026-12-28?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 18:25:06 +0000",
-      "description": "Most of what Altria Group sells is cigarettes and cigars, and those sales fell in each of the past two years. The brand Altria wants to grow is on!, its nicotine pouch line, and its shipments to stores rose about 13% from a year earlier in the September quarter. It isn't settled yet how much of that came from stores filling shelves with new pouches rather than from more people buying them.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "LAES",
-      "title": "LAES Stock Rises Overnight: SEALSQ Commits $100M For US Expansion — ‘2027 Will Be A Defining Year’ For Quantum-Secure World",
-      "link": "https://stocktwits.com/news-articles/markets/equity/laes-stock-sealsq-capital-us-comittment-quantum-technology/cNdwVL4RaO9?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 08:52:15 +0000",
-      "description": "SEALSQ has pledged $150 million for 2027 expansion, including $100 million in U.S. operations.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "LAES",
-      "title": "SEALSQ stock falls on $150M capital allocation plan for 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sealsq-stock-falls-150m-capital-140510920.html?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 14:05:10 +0000",
-      "description": "Investing.com -- Sealsq Corp (NASDAQ:LAES) stock fell 6.4% in premarket trading Monday after the company announced a $150 million capital allocation plan for 2027, earmarking $100 million for U.S. industrial expansion and $50 million for quantum-related investments and acquisitions.",
+      "matched_ticker": "MU",
+      "title": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
+      "link": "https://247wallst.com/investing/2027/01/01/amd-is-now-bigger-than-micron-which-earns-17-times-as-much/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 13:28:21 +0000",
+      "description": "A chip designer and a memory maker finished the year neck and neck in value, yet one keeps the profits and the other sells the promise. Investors are betting on which story lasts, and the cheaper bet may surprise you.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "MU",
-      "title": "Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
-      "link": "https://www.tikr.com/blog/warning-for-micron-apples-inventory-just-hit-a-record-14-5-billion-memory-buyers-may-have-bought-ahead?ref=yahoofinance&tlnk=yf-261231-rfpxq6mc&.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:06:52 +0000",
-      "description": "Key TakeawaysApple ended its fiscal year in September with a record $14. 5 billion of inventory, about 2.",
+      "title": "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:11:02 +0000",
+      "description": "Micron and Sandisk are riding the wave of AI-driven memory demand, but shifting industry dynamics and differing competitive strengths could determine which stock comes out ahead in 2027.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "MU",
-      "title": "New Memory Price Forecasts Signal Strong Demand for Micron but Raises Questions About Its Stock Performance",
-      "link": "https://www.ibtimes.com/micron-2027-memory-chip-price-outlook-3811408?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 11:30:02 +0000",
-      "description": "Micron could benefit from tighter DRAM supplies and sustained AI-driven demand in 2027, but weaker NAND pricing may make it harder to maintain exceptional earnings growth.",
+      "title": "Micron Trades at 3.7x Forward Earnings, Walmart at 40x. “It’s Unexplainable,” Says Ross Gerber. Time to Buy Micron?",
+      "link": "https://www.tikr.com/blog/micron-trades-at-3-7x-forward-earnings-walmart-at-40x-its-unexplainable-says-ross-gerber-time-to-buy-micron?ref=yahoofinance&tlnk=yf-270101-whjvf764&.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:06:30 +0000",
+      "description": "Key TakeawaysMicron Technology (MU) traded at 3. 7x forward earnings on December 29, compared with 40.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "MU",
-      "title": "Micron Faces Fresh China Threat as Stock Suffers Longest Losing Streak Since 2015",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-faces-fresh-china-threat-105652818.html?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 10:56:52 +0000",
-      "description": "Micron Stock Drops for 8th Straight Day as Chinese Rival Sparks Fresh Competition Fears",
+      "title": "A Major Research Firm Says Memory Prices Are Cooling: Does That Make Micron a Sell?",
+      "link": "https://www.fool.com/investing/2027/01/01/a-major-research-firm-says-memory-prices-are-cooling-does-that-make-micron-a-sell/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 10:46:01 +0000",
+      "description": "Memory prices are cooling, which has traditionally foretold a crash. But today's AI-powered chip market may be a different beast.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "MU",
-      "title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
-      "link": "https://www.fool.com/investing/2026/12/31/wall-street-sees-up-to-74-upside-in-3-ai-stocks-for-2027/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 10:22:02 +0000",
-      "description": "Three leading AI stocks have pulled back from their highs, and Wall Street sees big upside for them in the new year.",
+      "title": "“Four Successive Generations” of DRAM Leadership, Says Micron’s CEO. So Why Does SK Hynix Still Lead HBM?",
+      "link": "https://www.tikr.com/blog/four-successive-generations-of-dram-leadership-says-microns-ceo-so-why-does-sk-hynix-still-lead-hbm?ref=yahoofinance&tlnk=yf-270101-4g84gv7q&.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 09:58:07 +0000",
+      "description": "Key TakeawaysMicron CEO Sanjay Mehrotra claims four straight generations of DRAM technology leadership, yet SK hynix leads high-bandwidth memory (HBM). Counterpoint Research puts SK hynix at 46% of 2026 HBM shipments and Micron third at 22%.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "Prediction: What a $10,000 Investment in Micron Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
+      "link": "https://www.fool.com/investing/2027/01/01/prediction-what-a-usd10-000-investment-in-micron-right-now-could-be-worth-by-the-end-of-2027-in-a-best-case-and-worst-case-scenario/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 08:27:02 +0000",
+      "description": "Micron faces risks in 2027 but has considerable upside it things fall right.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets",
+      "link": "https://www.tikr.com/blog/ai-capex-is-now-more-dependent-on-external-financing-microns-biggest-buyers-are-leaning-on-credit-markets?ref=yahoofinance&tlnk=yf-270101-xmhw49c7&.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 06:00:04 +0000",
+      "description": "Key TakeawaysFiduciary Trust International’s Carin Pai said a lot of AI capex is now “more dependent on external financing,” and the Fed has raised rates twice this year. Amazon raised $115.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/did-ai-demand-export-curbs-050900651.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 05:09:00 +0000",
+      "description": "Micron Technology has completed a multiyear buyback program launched in May 2018, retiring about 160,343,505 shares, or 14.21% of its outstanding equity for roughly US$26.97b, including 25,000,000 shares repurchased between September 4 and December 17, 2026 for US$19.12b. The reduction in share count arrives just as Micron reports record AI driven results and contends with export controls and memory market volatility, which together concentrate future earnings power among fewer shares while...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?",
+      "link": "https://www.fool.com/investing/2026/12/31/should-you-buy-micron-stock-after-its-longest-losing-streak-since-2015/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 05:01:01 +0000",
+      "description": "The memory chip maker's stock has looked this cheap before, with mostly disappointing results for investors.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
+      "link": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 22:36:28 +0000",
+      "description": "Key TakeawaysPresident Trump is letting a bill that bars licenses for the most powerful AI chips to China become law without his signature. It takes effect Jan.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
+      "link": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:51:23 +0000",
+      "description": "Key TakeawaysA memory maker filed to buy $6. 9 billion of ASML DUV scanners for delivery through 2028, on top of an $8.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
+      "link": "https://www.fool.com/investing/2026/12/31/micron-s-next-growth-opportunity-may-have-nothing-to-do-with-data-centers/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:32:01 +0000",
+      "description": "New segments of the tech sector could keep demand for memory chips strong for years.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "Nvidia’s RTX 5070 Launched at $549. Now Memory Goes to AI Servers First. Micron Picked Its Customers",
+      "link": "https://www.tikr.com/blog/nvidias-rtx-5070-launched-at-549-now-memory-goes-to-ai-servers-first-micron-picked-its-customers?ref=yahoofinance&tlnk=yf-261231-rv4hr552&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:06:56 +0000",
+      "description": "Key TakeawaysNvidia’s GeForce RTX 5070 launched at $549, and the cheapest one Tom’s Hardware could find as of Dec. 22 was $919, about 1.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+      "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:55:36 +0000",
+      "description": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "MU",
+      "title": "Chip Stocks Trade as if Earnings Will “Actually Go Negative,” per Cameron Dawson. Nvidia’s Estimates Say They’ll More Than Double",
+      "link": "https://www.tikr.com/blog/chip-stocks-trade-as-if-earnings-will-actually-go-negative-per-cameron-dawson-nvidias-estimates-say-theyll-more-than-double?ref=yahoofinance&tlnk=yf-261231-7hj9v247&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:36:49 +0000",
+      "description": "Key TakeawaysOn CNBC’s Closing Bell, NewEdge Wealth’s Cameron Dawson said the semiconductor index’s 13x multiple only makes sense if chip earnings fall, while consensus has them doubling by 2028. Nvidia trades at 9.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "MU",
-      "title": "Nvidia, Micron and Others Are “About Two-Thirds of the Expected Earnings Growth” in the S&P 500, per Dan Nathan",
-      "link": "https://www.tikr.com/blog/nvidia-micron-and-others-are-about-two-thirds-of-the-expected-earnings-growth-in-the-sp-500-per-dan-nathan?ref=yahoofinance&tlnk=yf-261231-cgm54694&.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 07:55:31 +0000",
-      "description": "Key TakeawaysDan Nathan said on the RiskReversal Pod that Nvidia, Micron and a few other stocks make up about two-thirds of the S&P 500’s expected earnings growth. Whether the real share is two-thirds or the roughly half other strategists cite, S&P 500 holders are leaning hard on memory prices.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "MU, SKHY, SNDK In Focus As TrendForce Says Soaring Memory Costs Dent Gadget Sales — Flags January 2027 Demand Risks",
-      "link": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-trendforce-soaring-memory-costs-dent-gadget-sales-january-2027-demand-risks/cN3GtgPRaXX?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 03:39:32 +0000",
-      "description": "Rising memory costs hurt consumer electronics sales despite record U.S. Black Friday online spending of $13.1 billion.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch",
-      "link": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 03:13:28 +0000",
-      "description": "The MATCH Act is about to redraw the fault lines of global chipmaking, as tighter US export and service rules push more production and pricing power away from China and toward overseas suppliers. That shift could reshape where capital, margins, and risk cluster. This article walks through three stocks exposed to that news, and shows how each might either benefit or face new questions as production moves. The stocks covered below are just a sample, and the full screen surfaced 39 more...",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
-      "link": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 02:25:12 +0000",
-      "description": "Palihapitiya picked Sanjay Mehrotra as his best CEO besides Elon Musk, crediting him with nearly $600 billion in shareholder gains.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "Micron stock has a 2027 pricing problem",
-      "link": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:33:00 +0000",
-      "description": "One cooling trend tests its massive profit boom.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "TrendForce Sees DRAM Prices Rising Up to 8%. What It Means for Micron Stock",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-dram-prices-rising-220836412.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:08:36 +0000",
-      "description": "Flash prices are forecast to fall by a similar amount, and Micron sells both kinds of memory.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?",
-      "link": "https://www.tikr.com/blog/micron-is-up-150-in-2026-and-its-ceo-doesnt-see-when-supply-catches-up-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-p7qjrxjq&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:36:43 +0000",
-      "description": "Key TakeawaysMicron is up 150% in 2026 because an AI memory shortage more than tripled its fiscal 2026 revenue, but the stock is still 43% below its June 25 high. Fears about AI spending, China and memory prices have hit Micron and Sandisk since June, and Qualcomm is raising its own prices to cover higher input costs, memory included.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced?",
-      "link": "https://www.tikr.com/blog/even-if-microns-2027-profits-go-down-50-it-would-still-out-earn-broadcom-so-which-one-is-mispriced?ref=yahoofinance&tlnk=yf-261230-6h56c9jq&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:15:53 +0000",
-      "description": "Key TakeawaysMicron Technology (MU) could earn roughly $104 billion in fiscal 2027 even if normalized earnings fall 50% below expectations. Broadcom (AVGO) and Advanced Micro Devices (AMD) could earn approximately $97 billion and $29 billion, respectively, using current earnings estimates and diluted share counts.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
-      "link": "https://www.fool.com/investing/2026/12/30/sk-hynix-s-usd7-billion-asml-deal-raises-the-stakes-for-micron-as-ai-memory-race-intensifies/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:59:34 +0000",
-      "description": "The bigger question is which of these companies will turn this spending into sustained earnings growth.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "SNDK Vs MU — SanDisk Won The Memory Sprint In 2026, Micron Has Almost Caught Up",
-      "link": "https://stocktwits.com/news-articles/markets/equity/sndk-vs-mu-san-disk-won-the-memory-sprint-in-2026-micron-has-almost-caught-up/cN3bE1NRagR?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:28:09 +0000",
-      "description": "Micron's bigger DRAM and high-bandwidth memory business has helped it hold up better as the NAND outlook weakens, and the company says its entire 2027 HBM supply is already sold out.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "MU",
-      "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-business-strength-trump-support-and-mounting-probes-wall-street-s-2027-price-targets-show-a-167-chasm/cN3bGEgRaXu?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 08:31:15 +0000",
-      "description": "Most Wall Street analysts remain bullish on Nvidia, but the stock projections are all over the place.",
+      "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 13:00:00 +0000",
+      "description": "It's a new year and a new day for your portfolio.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "MU",
-      "title": "How Has Sandisk's Story Changed In A Year?",
-      "link": "https://www.trefis.com/stock/sndk/articles/640626/how-has-sandisk-s-story-changed-in-a-year/2026-12-31?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 11:50:27 +0000",
-      "description": "Sandisk stock closed at about $86 on Wednesday, December 30, or about 5 times what the company earned over the past year. The typical S&P 500 company trades at about 22 times its earnings, so a buyer here is paying little for Sandisk's profits and needs to know how long they last. In November 2025, management talked up a wave of PC upgrades. What does it talk about now.",
+      "title": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
+      "link": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-geopolitical-113718696.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:37:18 +0000",
+      "description": "Recent developments in the AI chips sector have highlighted significant market dynamics, as seen in the case of Advanced Micro Devices, Inc. (AMD). A report by Hunterbrook Media raised concerns over AMD's exposure to China, leading to a considerable decline of 7.7% in the company's stock value. This incident has prompted legal scrutiny by the Rosen Law Firm investigating potential securities claims on behalf of AMD shareholders. The situation underscores how geopolitical factors and market...",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "MU",
-      "title": "Netlist's $105M Q3 Revenue: Can Licensing Sustain the Surge?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/netlists-105m-q3-revenue-licensing-114900525.html?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 11:49:00 +0000",
-      "description": "NLST's licensing deals and AI-driven product demand lifted Q3 sales 149%, with a larger recurring revenue base expected in Q4.",
+      "title": "These Were the Hottest S&P 500 Stocks of 2026",
+      "link": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:57:36 +0000",
+      "description": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "MU",
-      "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
-      "link": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:32:35 +0000",
-      "description": "Baidu's balance sheet says the market is paying nothing for its search engine, cloud business, and robotaxis. So why does the stock keep sinking, and what could keep that cash out of shareholders' hands?",
+      "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+      "link": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:09:15 +0000",
+      "description": "Stocks closed out 2026 on a down note, with the S&P 500 notching its worst monthly losing streak since 2011. Still, the main indexes finished the year higher.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "MU",
-      "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
-      "link": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:32:27 +0000",
-      "description": "One Goldman unit trimmed its memory bets just as another told investors to buy Micron after a seven-day slide. Both claim to see the supply picture clearly, and only one can be right about what 2028 brings.",
+      "title": "SK hynix’s $15 Billion of ASML Orders This Year Says Korea Isn’t Planning for a Memory Peak",
+      "link": "https://www.tikr.com/blog/sk-hynixs-15-billion-of-asml-orders-this-year-says-korea-isnt-planning-for-a-memory-peak?ref=yahoofinance&tlnk=yf-261231-p7h5728c&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:58:53 +0000",
+      "description": "Key TakeawaysSK hynix ordered about $7 billion more of ASML scanners, bringing its 2026 ASML orders to about $15 billion, with deliveries running through 2028. The orders show management expects AI memory demand to last past 2027, even though the stock trades at 2.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "AMD",
+      "title": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
+      "link": "https://247wallst.com/investing/2027/01/01/amd-is-now-bigger-than-micron-which-earns-17-times-as-much/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 13:28:21 +0000",
+      "description": "A chip designer and a memory maker finished the year neck and neck in value, yet one keeps the profits and the other sells the promise. Investors are betting on which story lasts, and the cheaper bet may surprise you.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/31/advanced-micro-devices-vs-taiwan-semiconductor-manufacturing-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:34:02 +0000",
-      "description": "Advanced Micro Devices grew revenue 41.9% over its latest 12 months, while Taiwan Semi turned about 51.1% of its revenue into net income.",
+      "title": "AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher",
+      "link": "https://247wallst.com/investing/2027/01/01/amds-2027-bull-case-starts-at-466-with-wall-streets-top-target-sitting-much-higher/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 12:49:12 +0000",
+      "description": "AMD more than doubled in 2026, yet the stock still trails its peak by nearly 30%. Getting to $700 next year demands a steep climb, and it hinges on Helios, Venice, and a supply gap that Lisa Su admits is real.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Is AMD Worth 12 Times Hewlett Packard Enterprise?",
-      "link": "https://www.trefis.com/stock/amd/articles/637725/is-amd-worth-12-times-hewlett-packard-enterprise/2026-12-31?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:15:26 +0000",
-      "description": "AMD costs about 12 times as much as Hewlett Packard Enterprise (HPE). Yet each sells about $45 billion of goods and services a year. What do you get for the other 11.",
+      "title": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
+      "link": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-geopolitical-113718696.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:37:18 +0000",
+      "description": "Recent developments in the AI chips sector have highlighted significant market dynamics, as seen in the case of Advanced Micro Devices, Inc. (AMD). A report by Hunterbrook Media raised concerns over AMD's exposure to China, leading to a considerable decline of 7.7% in the company's stock value. This incident has prompted legal scrutiny by the Rosen Law Firm investigating potential securities claims on behalf of AMD shareholders. The situation underscores how geopolitical factors and market...",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 11:06:34 +0000",
-      "description": "AMD's $8.5 Billion Data Center Business Could Be Just the Beginning as 2027 Growth Accelerates",
+      "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+      "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 00:56:02 +0000",
+      "description": "Interestingly, the faster-growing of these two chipmakers also looks less expensive based on next year's expected earnings.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
-      "link": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 04:43:31 +0000",
-      "description": "SemiAnalysis identified growing CPU demand from AI agents as potentially the “most underappreciated” side of the AI trade.",
+      "title": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:07:47 +0000",
+      "description": "Advanced Micro Devices has delivered a huge run in recent years, and with the stock last closing at US$473.05, the immediate question for investors is whether that price can be backed up by the cash the business is expected to generate. Over the past 3 years, AMD has returned 249.6%, which puts a lot of future cash flow assumptions under the microscope for anyone buying in today. Recent AI focused partnerships, software gains on existing GPUs, and record data center demand all feed into...",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Why AI hardware wins or loses before customers ever use it",
-      "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 02:03:00 +0000",
-      "description": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "AMD",
-      "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:50:02 +0000",
-      "description": "Broadcom is a top AI stock pick for 2027.",
+      "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+      "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 20:44:02 +0000",
+      "description": "AMD is beating Intel where it counts, and it is the cheaper stock, too.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
-      "link": "https://www.fool.com/investing/2026/12/30/amd-stock-has-beaten-nvidia-stock-this-year-can-it-crush-its-rival-once-again-in-2027/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:42:00 +0000",
-      "description": "AMD's growth is poised to accelerate in 2027, but will that be enough to outperform Nvidia?",
+      "title": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+      "link": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 20:37:15 +0000",
+      "description": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend a customer up to $15. 7 billion to purchase OpenAI’s custom Jalapeño chips.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case",
-      "link": "https://247wallst.com/investing/2026/12/31/nvidia-stock-at-400-or-150-heres-the-bull-and-bear-case/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:47:53 +0000",
-      "description": "Nvidia posted a blowout quarter, then lost its CEO, admitted to weak internal controls and drew three federal investigators. Can a stock this beaten down still reward buyers, or is the real danger yet to arrive?",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "AMD",
-      "title": "VanEck Reveals 6 Stocks To Watch For 2027",
-      "link": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 05:00:00 +0000",
-      "description": "6 stocks to watch as VanEck names power AI’s biggest bottleneck in 2027, with debt costs deciding who gains.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "AMD",
-      "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
-      "link": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 23:09:28 +0000",
-      "description": "OpenAI hardware chief Richard Ho told Semafor that AI-driven optimization could eventually push the company to build its own chip fabrication plants.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "AMD",
-      "title": "Options Price A $10,000 Marvell Stake To Swing Thousands",
-      "link": "https://www.trefis.com/stock/mrvl/articles/640723/options-price-a-10-000-marvell-stake-to-swing-thousands/2026-12-31?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 13:00:31 +0000",
-      "description": "Marvell Technology stock has swung hard over the past year, and owners could fairly expect more of the same. Marvell sells the chips and optical parts that link AI computers together, and its revenue grew about 52% from a year earlier in the quarter that ended October 31, 2026. Sales built that fast on a few big cloud buyers can turn quickly. Yet the options market is pricing smaller swings for the year ahead than the stock made in the past one, though the range it prices is still wide.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "AMD",
-      "title": "Astera Labs and Intel Are Down 55%+ From Their Highs: Which Is the Better Buy?",
-      "link": "https://www.tikr.com/blog/astera-labs-and-intel-are-down-55-from-their-highs-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-7338ppc6&.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:37:08 +0000",
-      "description": "Key TakeawaysAstera Labs and Intel both sit about 60% below their June 30 highs, though both are still up for 2026. Analysts expect Astera’s revenue to grow 138% in 2026, against 17% for Intel, whose server sales are rising along with AMD’s.",
+      "title": "KHC, PINS, AMD: Checking In on November's Unusual Options Bets",
+      "link": "https://www.barchart.com/story/news/9497476/khc-pins-amd-checking-in-on-november-s-unusual-options-bets?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:30:02 +0000",
+      "description": "We revisit November's unusual options trades for Kraft Heinz, Pinterest, and AMD, which involved a Bear Call Spread, a long LEAPS call, a Covered Call, and a high-risk, high-reward Double Call Diagonal Spread.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Analyst data reveals Wall Street’s top consensus chip stock buys for 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-data-reveals-wall-street-121839344.html?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:18:39 +0000",
-      "description": "Investing.com -- A screen of U.S.-listed chip stocks over $10B market cap with at least 10 covering analysts gave 23 matches. The 15 below are ranked by analyst_rec (1 = Strong Buy, 5 = Sell). The screener’s rating scale isn’t labeled, so lower means more bullish. Values are index snapshots and may lag live prices, with the last data around Dec 31, 2026.",
+      "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
+      "link": "https://247wallst.com/investing/2027/01/01/nvidia-has-lost-nearly-26-this-year-anyone-investing-in-the-stock-should-circle-jan-15/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 12:33:21 +0000",
+      "description": "Earnings keep climbing while NVIDIA's stock keeps sliding, and one early-January event could finally force the two to meet. Here are the three reasons one analyst thinks the rebound starts there, and the number the company must prove.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027",
-      "link": "https://www.fool.com/investing/2026/12/31/wall-street-sees-up-to-74-upside-in-3-ai-stocks-for-2027/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 10:22:02 +0000",
-      "description": "Three leading AI stocks have pulled back from their highs, and Wall Street sees big upside for them in the new year.",
+      "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
+      "link": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:51:23 +0000",
+      "description": "Key TakeawaysA memory maker filed to buy $6. 9 billion of ASML DUV scanners for delivery through 2028, on top of an $8.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "OpenAI's chip bet could change its IPO story",
-      "link": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:03:55 +0000",
-      "description": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalapeño. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
+      "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
+      "link": "https://247wallst.com/investing/2026/12/31/nvidia-is-down-27-in-2026-as-the-megaspeed-chip-probe-hangs-over-the-stock-what-will-it-take-to-get-nvda-stock-back-to-175/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:55:56 +0000",
+      "description": "Record earnings should have made NVIDIA a winner this year. Instead, a chip-diversion case in Singapore and an empty CEO chair have turned the AI giant into the mega-cap laggard while rivals soar. Can anything reverse the slide?",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Oracle Is “Done With the Capital Raising” for Four Years, per Jim Lebenthal. That Takes Away the Bears’ Favorite Argument",
-      "link": "https://www.tikr.com/blog/oracle-is-done-with-the-capital-raising-for-four-years-per-jim-lebenthal-that-takes-away-the-bears-favorite-argument?ref=yahoofinance&tlnk=yf-261230-6f2g7x8m&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:50:36 +0000",
-      "description": "Key TakeawaysOracle Corporation (ORCL) says its $20 billion capital raise completes funding for its planned investment cycle through fiscal 2030, excluding debt refinancing. Broadcom (AVGO) reportedly agreed to lend Oracle up to $15.",
+      "title": "Michael Burry Declares Broadcom a ‘Natural Winner’ Amid Nvidia Woes. What This Means for AVGO Stock.",
+      "link": "https://www.barchart.com/story/news/9494126/michael-burry-declares-broadcom-a-natural-winner-amid-nvidia-woes-what-this-means-for-avgo-stock?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:30:03 +0000",
+      "description": "The popular investor believes the market is discounting the growth story around the custom chipmaker.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Super Micro's Backlog Waits on Customer Build-Outs",
-      "link": "https://www.trefis.com/stock/smci/articles/640185/super-micro-stock-demand-isn-t-what-holds-it-back/2026-12-30?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:04:24 +0000",
-      "description": "When an AI server maker's stock drops hard, the easy guess is that demand for its servers is fading. Super Micro Computer stock lost about 36% over the past three months, against a drop of about 4% for the S&P 500. Yet on November 3 the company raised its sales target for its fiscal year, and management said demand is not what limits it. Super Micro's upside sits mostly in orders it has already taken, waiting on its customers' data centers.",
+      "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
+      "link": "https://www.trefis.com/stock/nvda/articles/640688/own-nvidia-its-recovery-waits-on-trust-not-rates/2026-12-31?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 12:55:32 +0000",
+      "description": "If you own Nvidia, it's natural to blame rates for the slide since early October. Long-term rates are up for the year, and expensive growth stocks are supposed to suffer when that happens. Nvidia's own numbers don't fit that story. The stock has lost about 43% since its Oct 6 high, and all of that came from investors paying less for each dollar of profit, while the 10-year Treasury yield actually slipped. So we don't think a recovery is waiting on the Fed. It's waiting on investors to trust Nvid",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
-      "link": "https://www.tikr.com/blog/the-china-bill-stops-almost-any-export-of-any-advanced-microchip-nvidia-holders-should-model-china-at-zero?ref=yahoofinance&tlnk=yf-261230-8m8pp424&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:24:35 +0000",
-      "description": "Key TakeawaysA chip export bill becomes law on Jan. 1 without President Trump’s signature, and author Stephen Witt says it stops almost any advanced chip from reaching China.",
+      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 22:39:21 +0000",
+      "description": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "AMD",
+      "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
+      "link": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:20:27 +0000",
+      "description": "Key TakeawaysMeta Platforms (META) Chief AI Officer Alexandr Wang apologized for his language after remarks predicting AI would outperform humans in business became public on December 29. CEO Mark Zuckerberg is scheduled to testify before Congress on February 9, 2027.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "AMD",
+      "title": "Hedge Funds Bought AMD’s Dip While Retail Fled—Why 2027 Forces a Re-Rating",
+      "link": "https://247wallst.com/investing/2026/12/31/hedge-funds-bought-amds-dip-while-retail-fled-why-2027-forces-a-re-rating/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 17:45:46 +0000",
+      "description": "Big funds held tight while everyday investors headed for the exits, and AMD's data center boom is reshaping the entire business. One steep valuation question, and a handful of catalysts, will decide whether 2027 rewards the patient.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-      "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:05:00 +0000",
-      "description": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+      "title": "Converting $1 Million Of QQQ? Spread It, Save $89,000",
+      "link": "https://www.trefis.com/stock/qqq/articles/640825/converting-1-million-of-qqq-five-years-can-save-89-000/2026-12-31?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:15:05 +0000",
+      "description": "Many retirees hold the Nasdaq-100 fund (QQQ), which owns the largest companies on the Nasdaq stock market, in a traditional IRA. Every dollar taken out of that kind of account is taxed as income. A common view is that a dip is the time to move it into a Roth IRA, where withdrawals later come out tax-free. But the tax climbs steeply with the amount moved. So the room left in your tax bracket matters more than the price in deciding how much to move by December 31.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AMD",
-      "title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
-      "link": "https://247wallst.com/investing/2026/12/30/nvidias-ai-chip-dominance-faces-a-2027-inference-test/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:15:32 +0000",
-      "description": "Nvidia's revenue keeps climbing, yet its biggest customers are quietly building chips of their own. As AI shifts from training models to running them, which of four chipmakers stands to gain, and who should worry?",
+      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+      "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:55:36 +0000",
+      "description": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go.",
       "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "AMD",
+      "title": "Chip Stocks Trade as if Earnings Will “Actually Go Negative,” per Cameron Dawson. Nvidia’s Estimates Say They’ll More Than Double",
+      "link": "https://www.tikr.com/blog/chip-stocks-trade-as-if-earnings-will-actually-go-negative-per-cameron-dawson-nvidias-estimates-say-theyll-more-than-double?ref=yahoofinance&tlnk=yf-261231-7hj9v247&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:36:49 +0000",
+      "description": "Key TakeawaysOn CNBC’s Closing Bell, NewEdge Wealth’s Cameron Dawson said the semiconductor index’s 13x multiple only makes sense if chip earnings fall, while consensus has them doubling by 2028. Nvidia trades at 9.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "AMD",
+      "title": "3 AI Stocks That Could Double by 2028",
+      "link": "https://247wallst.com/investing/2026/12/31/3-ai-stocks-that-could-double-by-2028/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:33:06 +0000",
+      "description": "Three chipmakers feed the same AI boom, yet one soared past 100% this year while another sank. Doubling again by 2028 demands very different things from each, and only one path looks believable.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "WDC",
+      "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/31/qualcomm-vs-western-digital-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:33:01 +0000",
+      "description": "Western Digital's cloud end market accounted for about 89% of net revenue in its latest annual report.",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
@@ -631,15 +613,6 @@
     {
       "source": "yahoo",
       "matched_ticker": "WDC",
-      "title": "Western Digital Corporation (WDC) is Attracting Investor Attention: Here is What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/western-digital-corporation-wdc-attracting-130004418.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:00:04 +0000",
-      "description": "Zacks.com users have recently been watching Western Digital (WDC) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "WDC",
       "title": "TrendForce Sees NAND Prices Falling 3% to 8% and a 2027 Oversupply. Sandisk Feels It Before Micron’s AI Memory Does",
       "link": "https://www.tikr.com/blog/trendforce-sees-nand-prices-falling-3-to-8-and-a-2027-oversupply-sandisk-feels-it-before-microns-ai-memory-does?ref=yahoofinance&tlnk=yf-261230-g6hhqw7m&.tsrc=rss",
       "pubDate": "Wed, 30 Dec 2026 16:11:38 +0000",
@@ -667,11 +640,29 @@
     {
       "source": "yahoo",
       "matched_ticker": "WDC",
-      "title": "Seagate Just Gained 19% in a Month. Disk Drives Are Still “Really, Really Short.” Take Profits, or Buy More?",
-      "link": "https://www.tikr.com/blog/seagate-just-gained-19-in-a-month-disk-drives-are-still-really-really-short-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261229-wxvjcgvc&.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:29:43 +0000",
-      "description": "Key TakeawaysSeagate stock is up 19% in the past month as beaten-down storage and memory stocks bounced back. Western Digital and Micron rose too.",
-      "company_mentioned_in_text": true
+      "title": "These Were the Hottest S&P 500 Stocks of 2026",
+      "link": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:57:36 +0000",
+      "description": "Tech names dominate the list of the S&P 500's top 25 stocks of 2026, but some of the winners might surprise you.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "WDC",
+      "title": "Micron Is Staring Down Its Longest Losing Streak of 2026 While Analysts Defend It—I’m Buying",
+      "link": "https://247wallst.com/investing/2026/12/31/micron-is-staring-down-its-longest-losing-streak-of-2026-while-analysts-defend-it-im-buying/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:29:16 +0000",
+      "description": "Micron just posted the best quarter in its history, yet the stock keeps sliding and now trades below what the company paid to buy it back. One income-minded investor explains why the selloff looks like a gift, and which risks still worry him.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "WDC",
+      "title": "SanDisk Was One of 2026’s Best Stocks. Our Model Sees 51% More Upside",
+      "link": "https://247wallst.com/investing/2026/12/31/sandisk-was-one-of-2026s-best-stocks-our-model-sees-51-more-upside/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:03:52 +0000",
+      "description": "SanDisk posted record revenue and still watched a 30% selloff drag shares far below their peak. Now the stock trades at a strikingly low multiple of forward earnings, and the market seems convinced the good times are about to end.",
+      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
@@ -738,29 +729,20 @@
     },
     {
       "source": "yahoo",
-      "matched_ticker": "WDC",
-      "title": "Micron Stock Is Down 39% Since June. Are Cheap Chinese Chips A Reason To Sell?",
-      "link": "https://www.trefis.com/stock/mu/articles/639518/micron-stock-is-down-39-since-june-are-cheap-chinese-chips-a-reason-to-sell/2026-12-29?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:05:41 +0000",
-      "description": "If you own Micron stock, you have had a hard six months. The shares are down 39% since June. Micron makes the memory chips inside phones and computers. A Chinese rival is selling more memory chips, and chip prices could fall.",
-      "company_mentioned_in_text": false
+      "matched_ticker": "VST",
+      "title": "Amazon’s 20-Year Nuclear Deal Could Make This Energy Stock the Next Big Winner",
+      "link": "https://www.barchart.com/story/news/9492015/amazons-20-year-nuclear-deal-could-make-this-energy-stock-the-next-big-winner?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 12:30:03 +0000",
+      "description": "Amazon's growing appetite for nuclear power could strengthen Vistra's earnings power and put its existing nuclear fleet in the spotlight.",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
-      "matched_ticker": "WDC",
-      "title": "Sandisk Stock Has Lost About 70% Since June. History Says How Many Years Memory and Storage Stocks Take to Recover.",
-      "link": "https://www.fool.com/investing/2026/12/29/sandisk-stock-has-lost-about-70-since-june-history-says-how-many-years-memory-and-storage-stocks-take-to-recover/?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 09:16:02 +0000",
-      "description": "Even a lengthy recovery could turn out quite well for investors buying shares of the flash memory company today.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "WDC",
-      "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside",
-      "link": "https://stocktwits.com/news-articles/markets/equity/nlst-2026-rally-outperforms-mu-wdc-dram-nasdaq-relisting-memory-prices/cNdwjOGRaOb?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 06:17:06 +0000",
-      "description": "Netlist is on track to post over 600% returns in 2026 and is eclipsing gains of major players, including Micron Technology and Western Digital.",
+      "matched_ticker": "VST",
+      "title": "Opinion: “Most of the Data Center Load Won’t Show Up” in 2027. That’s a Problem for Constellation and Vistra",
+      "link": "https://www.tikr.com/blog/opinion-most-of-the-data-center-load-wont-show-up-in-2027-thats-a-problem-for-constellation-and-vistra?ref=yahoofinance&tlnk=yf-261231-566jhgwj&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 05:18:34 +0000",
+      "description": "Key TakeawaysFormer Energy Department official Jigar Shah predicts that most of the expected data center load won’t show up, and that at least one utility will be caught overbuilding. Weaker demand would hurt Constellation Energy, Vistra and Talen Energy, whose growth leans on tight power supply.",
       "company_mentioned_in_text": true
     },
     {
@@ -811,11 +793,11 @@
     {
       "source": "yahoo",
       "matched_ticker": "VST",
-      "title": "Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/28/bloom-energy-vs-vistra-which-energy-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 17:35:01 +0000",
-      "description": "Bloom Energy's on-site fuel cells target AI data center power, while Vistra's nuclear-heavy portfolio carries a far lower price tag, so which fits your portfolio?",
-      "company_mentioned_in_text": true
+      "title": "NRG Stock Is Having Its Worst Year Since 2015, Even as a Tech Giant Talks About 2.4 GW More",
+      "link": "https://247wallst.com/investing/2026/12/31/nrg-stock-is-having-its-worst-year-since-2015-even-as-a-tech-giant-talks-about-2-4-gw-more/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 13:07:12 +0000",
+      "description": "A hyperscaler just locked in a 15-year power deal and is courting NRG for far more, yet the stock keeps sliding. Texas politics, weak power prices, and a heavy debt load all complicate what looks like a clear win.",
+      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
@@ -838,6 +820,24 @@
     {
       "source": "yahoo",
       "matched_ticker": "VST",
+      "title": "Fermi Stock Is Down 78% in 2026, and Good News Just Made It Worse",
+      "link": "https://247wallst.com/investing/2026/12/31/fermi-stock-is-down-78-in-2026-and-good-news-just-made-it-worse/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:27:33 +0000",
+      "description": "A signed hyperscaler lease should have been a lifeline for Fermi. Instead, buried conditions, a ticking March deadline, and a financing gap have investors asking whether this deal can survive long enough to pay off.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "VST",
+      "title": "Your 'Safe' NRG Stock Now Falls With Nvidia",
+      "link": "https://www.trefis.com/stock/nrg/articles/640747/your-safe-nrg-stock-now-falls-with-nvidia/2026-12-31?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:45:23 +0000",
+      "description": "If you own NRG Energy, you probably think of it as the steady part of your money: a power company, a long way from the argument over whether AI stocks are a bubble. The stock hasn't traded that way. Since 2023, on the days Nvidia closed down 3% or more, NRG fell about 2% on average while the S&P 500 fund fell about 1%. Whatever you think of an AI bubble, NRG's price is already riding part of it, and that began years before Wednesday's data-center deal.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "VST",
       "title": "Latest News In Energy Transition - Powering The Future: $566M Cormorant Energy Storage Project",
       "link": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-powering-113701598.html?.tsrc=rss",
       "pubDate": "Thu, 31 Dec 2026 11:37:01 +0000",
@@ -855,21 +855,39 @@
     },
     {
       "source": "yahoo",
-      "matched_ticker": "VST",
-      "title": "3 Power Companies Caused Over Half Of Utility Fund XLU's Loss When Stocks Fell In 2025",
-      "link": "https://www.trefis.com/stock/xlu/articles/639507/3-power-companies-caused-over-half-of-utility-fund-xlu-s-loss-when-stocks-fell-in-2025/2026-12-29?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 11:00:21 +0000",
-      "description": "Say you put $1 million of your savings in XLU to have something calm beside your other stocks. It's a fund that owns the big US power, gas and water companies.",
-      "company_mentioned_in_text": false
+      "matched_ticker": "ANET",
+      "title": "Arista Networks (ANET) Dips More Than Broader Market: What You Should Know",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-dips-more-214504756.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:45:04 +0000",
+      "description": "In the most recent trading session, Arista Networks (ANET) closed at $228.02, indicating a -2.24% shift from the previous trading day.",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
-      "matched_ticker": "VST",
-      "title": "7 U.S. utility stocks with high upside potential heading into 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/7-u-utility-stocks-high-113457473.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 11:34:57 +0000",
-      "description": "Investing.com -- Screening U.S. Utilities above $5B market cap with 3-year EPS CAGR above 6% returned 38 matches. The 15 pulled are the highest-growth names. Screener values are snapshots and may lag live prices. The FinQL fair values below are as of Dec 29, 2026, 12:04 PM CET.",
-      "company_mentioned_in_text": false
+      "matched_ticker": "ANET",
+      "title": "Arista (ANET) Stock Could Be 29% Above Fair Value On Cash Flow",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/arista-anet-stock-could-29-210825085.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:08:25 +0000",
+      "description": "Arista Networks has seen its stock deliver very strong gains in recent years, which naturally raises the question of whether the current share price is adequately supported by the cash the business can generate. For anyone looking at Arista today, the issue is less about the past share price path and more about what those cash flows imply for value from here. Over the past 5 years the stock has returned roughly 7x, which puts a lot of expectations about future cash generation into the...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ANET",
+      "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
+      "link": "https://www.tikr.com/blog/arista-is-up-74-in-2026-at-record-highs-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261231-pc9mqv48&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:36:36 +0000",
+      "description": "Key TakeawaysArista Networks is up 74. 2% in 2026 near record highs, though Cisco did even better at 80.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ANET",
+      "title": "Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/31/arista-networks-vs-servicenow-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:35:46 +0000",
+      "description": "Arista's 12-month revenue reached almost $12 billion, growth of approximately 41%, while ServiceNow's reached about $15.4 billion, up approximately 22%.",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
@@ -892,11 +910,11 @@
     {
       "source": "yahoo",
       "matched_ticker": "ANET",
-      "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "link": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 10:16:48 +0000",
-      "description": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%.",
-      "company_mentioned_in_text": true
+      "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
+      "link": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:20:27 +0000",
+      "description": "Key TakeawaysMeta Platforms (META) Chief AI Officer Alexandr Wang apologized for his language after remarks predicting AI would outperform humans in business became public on December 29. CEO Mark Zuckerberg is scheduled to testify before Congress on February 9, 2027.",
+      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
@@ -919,20 +937,11 @@
     {
       "source": "yahoo",
       "matched_ticker": "ANET",
-      "title": "Analysts Can’t Get Enough of Arista Networks. It’s Wall Street’s Favorite S&P 500 Stock for 2027.",
-      "link": "https://www.barchart.com/story/news/9463499/analysts-cant-get-enough-of-arista-networks-its-wall-streets-favorite-s-p-500-stock-for-2027?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:30:03 +0000",
-      "description": "Arista Networks enters 2027 with unanimous “Buy” ratings and forecasts for $7 billion in AI networking revenue. But a demanding valuation suggests investors may be better off waiting for a pullback.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ANET",
-      "title": "Buy 3 Women-Led Companies With Stocks Poised to Soar in 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-3-women-led-companies-140000501.html?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 14:00:00 +0000",
-      "description": "Arista Networks, ADP and Ulta Beauty offer growth prospects under female leadership, backed by business expansion, earnings growth and industry-specific demand.",
-      "company_mentioned_in_text": true
+      "title": "Meta’s Capex Should Hit About 68 Cents of Every Revenue Dollar Next Year, vs. 20 Cents in 2023",
+      "link": "https://www.tikr.com/blog/metas-capex-should-hit-about-68-cents-of-every-revenue-dollar-next-year-vs-20-cents-in-2023?ref=yahoofinance&tlnk=yf-261231-mcxmgph6&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 08:23:16 +0000",
+      "description": "Key TakeawaysAnalysts expect Meta to spend about 68 cents of every revenue dollar on capex in 2027, up from 20 cents in 2023. Revenue growth won’t bring that down soon: consensus still has capex above 60 cents of each dollar in 2028.",
+      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
@@ -941,69 +950,6 @@
       "link": "https://www.trefis.com/stock/smci/articles/639814/what-would-make-super-micro-stock-a-buy/2026-12-29?.tsrc=rss",
       "pubDate": "Tue, 29 Dec 2026 15:55:07 +0000",
       "description": "Super Micro Computer stock has lost almost half its value since its highest close of the past year in early June, even though the company's sales nearly quadrupled in the quarter that ended in September. Buying now is a bet that its cash will catch up with its profits, so the question for anyone who wants to own it is whether now is still too early.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ANET",
-      "title": "Cloud AI Today - Oman Boosts AI Adoption With Omantel-Dyna Partnership",
-      "link": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-oman-boosts-123724458.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:37:24 +0000",
-      "description": "Omantel has partnered with Dyna.Ai to accelerate the adoption of enterprise AI solutions across Oman. This strategic collaboration aims to enhance customer experience, improve operational efficiency, and drive business growth by integrating advanced AI solutions into existing enterprise workflows. With a focus on leveraging the National Cloud, the partnership is set to position Oman as a leader in sovereign AI adoption, aligning with the nation's digital transformation goals. The...",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ANET",
-      "title": "3 Top-Ranked AI Networking Stocks to Buy in 2027",
-      "link": "https://finance.yahoo.com/technology/ai/articles/3-top-ranked-ai-networking-165300816.html?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 16:53:00 +0000",
-      "description": "ANET, CSCO and HPE are poised to benefit from surging AI networking demand, high-speed Ethernet adoption and expanding data center infrastructure in 2027.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ANET",
-      "title": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ciscos-networking-growth-accelerates-beat-164000510.html?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 16:40:00 +0000",
-      "description": "CSCO's AI networking momentum accelerates on hyperscaler demand, Silicon One adoption and enterprise upgrades.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ANET",
-      "title": "Wall Street Hates Berkshire Hathaway. Is the Warren Buffett Premium Completely Gone?",
-      "link": "https://247wallst.com/investing/2026/12/28/wall-street-hates-berkshire-hathaway-is-the-warren-buffett-premium-completely-gone/?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 16:07:39 +0000",
-      "description": "Analysts have turned sharply on Berkshire Hathaway just as Greg Abel takes the helm, yet the stock has quietly defied them all year. So who is right, and what price would make the shares a smarter buy?",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ANET",
-      "title": "After Its CEO Reversal, Could NVIDIA Stock Swing Big?",
-      "link": "https://www.trefis.com/stock/nvda/articles/639071/after-its-ceo-reversal-could-nvidia-stock-swing-big/2026-12-28?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 15:40:05 +0000",
-      "description": "NVIDIA's board said on November 17 that it did not intend to bring back its chief executive, who had resigned on November 12. On November 23, the company reinstated him. A reversal like that at the top makes the next year harder to call for NVIDIA stock, because its price now has to reflect who runs the company as well as how fast it grows. So how far could the stock move on you over the coming year, and is that more than you have already sat through.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ANET",
-      "title": "Which corners of tech sector look best positioned to outperform in 2027?",
-      "link": "https://finance.yahoo.com/technology/articles/corners-tech-sector-look-best-131737512.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:17:37 +0000",
-      "description": "Investing.com -- The best-positioned corners for 2027 look like AI bottleneck suppliers (memory, networking, optical, connectors) and cybersecurity/enterprise software. Valuation and capex risk separate them. This is a data-backed read, not a forecast. Screener values below are snapshots and may lag live prices (as of Dec 29, 2026).",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ANET",
-      "title": "Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose",
-      "link": "https://www.tikr.com/blog/opinion-ai-guidance-gets-reined-in-when-earnings-season-starts-per-dan-niles-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261229-573jmcg7&.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 11:50:28 +0000",
-      "description": "Key TakeawaysDan Niles expects a tougher January for stocks because he thinks AI-related guidance will be reined in once earnings season starts. Nvidia has the most to lose, since hyperscalers bring in about half its sales and analysts expect 72% revenue growth in the year ending January 2028.",
       "company_mentioned_in_text": false
     },
     {
@@ -1026,183 +972,174 @@
     },
     {
       "source": "yahoo",
-      "matched_ticker": "CCJ",
-      "title": "Uranium Energy's March Report Could Decide The Stock",
-      "link": "https://www.trefis.com/stock/uec/articles/639081/uranium-energy-s-march-report-could-decide-the-stock/2026-12-28?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 15:05:04 +0000",
-      "description": "The case for owning Uranium Energy usually starts with the uranium price, and the company sells every contracted pound at the spot price, with no hedges. Yet the stock has lost about half its value over the past year. It hit its lowest close of that year on December 10, the day management said spot uranium had held steady at around $90 a pound. We think the next six months turn more on the company's own mines. Below are the events most likely to move Uranium Energy stock over that time.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-      "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:05:00 +0000",
-      "description": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+      "title": "Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-may-41-130707472.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 13:07:07 +0000",
+      "description": "Oracle has had a rough year in the market, and the slide in 2026 has put a spotlight squarely on one question for investors. Is the current share price properly reflecting what the company’s cash flows can support over time, or has sentiment moved further than the underlying economics justify? Year to date the stock has fallen 43.3%, which puts a sharp reset in expectations on the table and raises the stakes for what Oracle’s cash generation can bear. Big spending commitments on AI...",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "Why AI hardware wins or loses before customers ever use it",
-      "link": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 02:03:00 +0000",
-      "description": "As Big Tech pours billions into AI infrastructure, a costly quality-control challenge is emerging.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ORCL",
-      "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
-      "link": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 00:52:01 +0000",
-      "description": "If a customer has trouble paying the loan back, the chipmaker could have an even bigger problem on its hands.",
+      "title": "Sugar Water Beat AI Again as Coca-Cola Is Now Worth More Than Oracle",
+      "link": "https://247wallst.com/investing/2027/01/01/sugar-water-beat-ai-again-as-coca-cola-is-now-worth-more-than-oracle/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 12:17:25 +0000",
+      "description": "Oracle has the bigger revenue, the bigger profit, and a $638 billion backlog, yet the market is quietly siding with a soda maker. One number on the balance sheet explains why investors are choosing boring over booming.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "5 things you probably didn’t know about Oracle co-founder Larry Ellison",
-      "link": "https://www.thestreet.com/personalities/little-known-facts-about-larry-ellison?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 00:37:42 +0000",
-      "description": "From fighter jets to an island in Hawaii, the billionaire tech mogul’s life outside Silicon Valley is anything but ordinary.",
+      "title": "Oracle Has Fallen 43% in a Year. What Will It Take to Get Back to $195?",
+      "link": "https://www.tikr.com/blog/oracle-has-fallen-43-in-a-year-what-will-it-take-to-get-back-to-195?ref=yahoofinance&tlnk=yf-270101-659j5xgc&.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 04:29:26 +0000",
+      "description": "Key TakeawaysOracle has fallen 43% in the past year as investors worried about how it pays for its AI build, even as its fiscal second-quarter revenue grew 38%. Oracle says its build is now fully funded through fiscal 2030, so the bigger risk is whether its customers pay, OpenAI above all, a worry CoreWeave and Applied Digital share.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips",
-      "link": "https://finance.yahoo.com/technology/ai/articles/oracle-could-borrow-15-7-220739716.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:07:39 +0000",
-      "description": "Oracle's quarterly report describes the supplier loan, and none of it had been used by November 30.",
+      "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
+      "link": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-chips-as-nvidia-pushes-back-thats-more-openai-risk-for-broadcom?ref=yahoofinance&tlnk=yf-261231-7gmvh9jw&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:20:25 +0000",
+      "description": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend Oracle (ORCL) up to $15. 7 billion at a fixed 5.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "Oracle Is “Done With the Capital Raising” for Four Years, per Jim Lebenthal. That Takes Away the Bears’ Favorite Argument",
-      "link": "https://www.tikr.com/blog/oracle-is-done-with-the-capital-raising-for-four-years-per-jim-lebenthal-that-takes-away-the-bears-favorite-argument?ref=yahoofinance&tlnk=yf-261230-6f2g7x8m&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:50:36 +0000",
-      "description": "Key TakeawaysOracle Corporation (ORCL) says its $20 billion capital raise completes funding for its planned investment cycle through fiscal 2030, excluding debt refinancing. Broadcom (AVGO) reportedly agreed to lend Oracle up to $15.",
+      "title": "In 2028, Anthropic “Will Be Broadcom’s Largest Customer,” per Gil Luria. Broadcom’s Growth Now Rides on Two AI Labs",
+      "link": "https://www.tikr.com/blog/in-2028-anthropic-will-be-broadcoms-largest-customer-per-gil-luria-broadcoms-growth-now-rides-on-two-ai-labs?ref=yahoofinance&tlnk=yf-261231-75hrr8wq&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:26:59 +0000",
+      "description": "Key TakeawaysOracle lined up a secured loan of up to $15. 7 billion at a fixed 5.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ORCL",
+      "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser",
+      "link": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-jalapeno-chips-cerebras-is-the-real-loser?ref=yahoofinance&tlnk=yf-261231-fc9h37fx&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:16:33 +0000",
+      "description": "Key TakeawaysBroadcom (AVGO) reportedly agreed to provide Oracle (ORCL) with up to $15. 7 billion in secured financing for OpenAI’s Jalapeño chips.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "Oracle Is Down 40% in 2026 While Palantir Is Up 28%: Which Is the Better Buy?",
-      "link": "https://www.tikr.com/blog/oracle-is-down-40-in-2026-while-palantir-is-up-28-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-79g655w4&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:20:40 +0000",
-      "description": "Key TakeawaysOracle stock is down 40% in 2026 and trades at about 13x forward earnings, while Palantir is up 28% and trades at about 90x. Palantir’s revenue grew 96% last quarter, about twice as fast as Snowflake’s, and Palantir trades at a lower multiple than Snowflake.",
+      "title": "Broadcom Is Reportedly Lending Oracle Up to $15.7 Billion",
+      "link": "https://247wallst.com/investing/2026/12/31/broadcom-is-reportedly-lending-oracle-up-to-15-7-billion/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:52:00 +0000",
+      "description": "Oracle's bonds cost far more than a loan from a supplier that wants Oracle buying its chips. Two filings describe the same deal without naming names, and the cheap rate hides a catch that shifts risk onto the lender.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "AI’s Build-Out Is “a Credit Problem, Not the Underlying Rate Problem.” Oracle and Meta Holders Should Watch Spreads",
-      "link": "https://www.tikr.com/blog/ais-build-out-is-a-credit-problem-not-the-underlying-rate-problem-oracle-and-meta-holders-should-watch-spreads?ref=yahoofinance&tlnk=yf-261230-p8744586&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:54:43 +0000",
-      "description": "Key TakeawaysGoldman Sachs expects five big US tech companies to sell $440 billion of bonds in 2027. Roundhill Investments’ Drew Pettit argues that credit spreads matter more than Treasury yields for funding the AI build-out.",
+      "title": "Not Good: OpenAI’s Lenders Turn Tougher and Project Jupiter’s Pipeline Slips. That’s a Double Hit for Oracle",
+      "link": "https://www.tikr.com/blog/oracle-openai-lenders-project-jupiter-pipeline-delay?ref=yahoofinance&tlnk=yf-261231-3frq69rx&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:20:49 +0000",
+      "description": "Key TakeawaysOpenAI’s lenders are reportedly demanding tougher terms. Separately, the gas pipeline for Oracle (ORCL:NYSE)‘s Project Jupiter campus in New Mexico has slipped three months, to May 17, 2027.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "Sector Update: Tech Stocks Fall Wednesday Afternoon",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-wednesday-183700935.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:37:00 +0000",
-      "description": "Tech stocks were lower Wednesday afternoon, with the State Street Technology Select Sector SPDR ETF",
+      "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
+      "link": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:05:21 +0000",
+      "description": "Yahoo Finance Executive Editor Brian Sozzi looks back on the floundering restaurant industry after a year full of franchise closures and bankruptcies for various fast food brands. Slatestone Wealth Partner and Chief Market Strategist, Kace Capital Advisors Founder and CEO Kenny Polcari, joins Sozzi for a 1-on-1 to discuss the past year in the markets, a look ahead to 2027, and what investing resolutions you can make for the future.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "Why Broadcom’s $15.7B AI Loan Deserves a Closer Look",
-      "link": "https://www.trefis.com/stock/avgo/articles/640270/broadcom-sells-ai-chips-faster-than-buyers-pay/2026-12-30?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:33:00 +0000",
-      "description": "Most people who own Broadcom picture its AI chip business simply. A big tech company orders custom chips, Broadcom ships them, and the cash comes in. Broadcom's own annual report complicates that picture. It says that in October the company agreed to lend a customer up to $15.7 billion so that customer could buy its AI racks. Broadcom can afford that loan, but its books already show sales running ahead of the cash that pays for them, and that gap is what an owner should watch now.",
+      "title": "Salesforce's Sales Sped Up While Its Stock Sank",
+      "link": "https://www.trefis.com/stock/crm/articles/640684/salesforce-s-sales-sped-up-while-its-stock-sank/2026-12-31?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 12:55:32 +0000",
+      "description": "Salesforce stock lost about 35% in the three months from October 1 to December 30, while the S&P 500 slipped about 4%. Over the same stretch, the company reported faster sales growth and, on December 2, raised the midpoint of its revenue outlook for the year by $75 million. We think the business you own looks much as it did in October, and what changed is the price on it and the weight of the debt behind it.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "Big Tech’s Capex Consensus Climbed $800 Billion This Year to “About $1.9 Trillion,” per Goldman. So Who Collects the Most?",
-      "link": "https://www.tikr.com/blog/big-tech-capex-nvidia-biggest-winner?ref=yahoofinance&tlnk=yf-261231-p2mxg7jh&.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 11:11:59 +0000",
-      "description": "Key TakeawaysWall Street’s capex consensus for Meta Platforms (META:NASDAQ), Alphabet (GOOG), Amazon (AMZN:NASDAQ), Microsoft (MSFT:NASDAQ) and Oracle across 2026 and 2027 rose about $800 billion this year, to about $1. 9 trillion, per Goldman Sachs.",
+      "title": "AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher",
+      "link": "https://247wallst.com/investing/2027/01/01/amds-2027-bull-case-starts-at-466-with-wall-streets-top-target-sitting-much-higher/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 12:49:12 +0000",
+      "description": "AMD more than doubled in 2026, yet the stock still trails its peak by nearly 30%. Getting to $700 next year demands a steep climb, and it hinges on Helios, Venice, and a supply gap that Lisa Su admits is real.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ORCL",
+      "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+      "link": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 19:02:05 +0000",
+      "description": "Five giants are racing to build AI data centers faster than their cash can follow, and the biggest spender trades at the cheapest multiple of the group. One earnings report in February could show whether investors still trust the payoff.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ORCL",
+      "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
+      "link": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 17:55:08 +0000",
+      "description": "A reported financing facility could hand Broadcom locked-in volume while Nvidia sits on the sidelines. But a $50 billion guarantee exposure and an unconfirmed link lurk beneath the bull case. Can the stock really deliver a 2027 breakout?",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
-      "link": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 02:49:01 +0000",
-      "description": "CoreWeave’s bond spreads narrowed as December fundraising eased debt concerns.",
+      "title": "Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here’s Why.",
+      "link": "https://www.barchart.com/story/news/9496819/amazon-is-the-only-hyperscaler-beating-the-nasdaq-100-in-2026-heres-why?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 17:16:48 +0000",
+      "description": "Amazon has emerged as the standout hyperscaler in 2026, powered by accelerating AWS growth, improving retail profitability, and rising AI demand.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "CGDV's Perfect Dip Record Says Less Than It Seems",
-      "link": "https://www.trefis.com/stock/cgdv/articles/639870/cgdv-etf-has-looked-like-this-before-what-happened-next/2026-12-30?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 01:09:19 +0000",
-      "description": "A fund you like that slips below its high and starts climbing back can look like a chance to add more. The Capital Group Dividend Value ETF (CGDV), a fund that trades like a stock, is there now, about 6% below its August high counting dividends. The seven earlier times it looked like this, it was higher three months later every time. But it rose in most ordinary three-month stretches too, so we think the pattern adds little, and the better question is how much of your savings should sit in this",
+      "title": "What Are IBM Stock Bears Missing?",
+      "link": "https://www.trefis.com/stock/ibm/articles/640775/what-are-ibm-stock-bears-missing/2026-12-31?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:10:04 +0000",
+      "description": "International Business Machines still sells mainframes, the big computers that banks and airlines run their transactions on. The software that runs on them was a large part of why IBM's software business sped up in the quarter that ended in September. Yet the stock lost about 4% over the past year, dividends included, while the S&P 500 gained about 7%. So how much is the mainframe really adding.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "OpenAI's chip bet could change its IPO story",
-      "link": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:03:55 +0000",
-      "description": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalapeño. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
+      "title": "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
+      "link": "https://finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:58:48 +0000",
+      "description": "Amazon (AMZN) shares are up 19% year-to-date, outperforming its hyperscaler peers as accelerating AWS sales and growing ambitions for its custom Trainium AI chips help fuel momentum. Yahoo Finance Executive Editor Brian Sozzi highlights three things he's watching to determine whether Amazon can build on its momentum and deliver another winning year for investors in 2027.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "ORCL",
-      "title": "The AI race is becoming a custom chip race",
-      "link": "https://finance.yahoo.com/video/the-ai-race-is-becoming-a-custom-chip-race-211552261.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:15:52 +0000",
-      "description": "Deirdre Bosa opens up her show, \"Deirdre Bosa Live,\" with a look at why custom artificial intelligence (AI) chips are becoming just as important as the models they power. Bosa highlights Google's (GOOG, GOOGL) Gemini 4 Neon and the moves Oracle (ORCL) and OpenAI (OPAI.PVT) are making to develop their own chips, examining how custom silicon is becoming a critical competitive advantage in the AI race.",
+      "title": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
+      "link": "https://finance.yahoo.com/technology/articles/cbrs-hyperscaler-deals-lift-demand-141000657.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:10:00 +0000",
+      "description": "Cerebras Systems gains clearer visibility into AI inference demand through hyperscaler deals as it forecasts revenues will triple in 2027.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ORCL",
+      "title": "Broadcom Is Only Up 13% in 2026, but Its Adjusted Earnings Grew 72%. Time to Buy?",
+      "link": "https://www.tikr.com/blog/broadcom-is-only-up-13-in-2026-but-its-adjusted-earnings-grew-72-time-to-buy?ref=yahoofinance&tlnk=yf-261231-mhm5cx4x&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 13:51:11 +0000",
+      "description": "Key TakeawaysBroadcom stock is up 13% in 2026, well behind Micron and AMD, even though its fiscal 2026 revenue rose 67% to $106. 5 billion and its adjusted EPS rose 72%.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "CEG",
+      "title": "Opinion: “Most of the Data Center Load Won’t Show Up” in 2027. That’s a Problem for Constellation and Vistra",
+      "link": "https://www.tikr.com/blog/opinion-most-of-the-data-center-load-wont-show-up-in-2027-thats-a-problem-for-constellation-and-vistra?ref=yahoofinance&tlnk=yf-261231-566jhgwj&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 05:18:34 +0000",
+      "description": "Key TakeawaysFormer Energy Department official Jigar Shah predicts that most of the expected data center load won’t show up, and that at least one utility will be caught overbuilding. Weaker demand would hurt Constellation Energy, Vistra and Talen Energy, whose growth leans on tight power supply.",
       "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ORCL",
-      "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-      "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:58:56 +0000",
-      "description": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ORCL",
-      "title": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today",
-      "link": "https://247wallst.com/investing/2026/12/30/michael-burry-swapped-his-nvidia-calls-for-broadcom-last-week-broadcom-has-climbed-26-in-a-month-while-nvidia-is-falling-3-today/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:56:32 +0000",
-      "description": "Michael Burry walked away from NVIDIA and quietly picked a different AI chip winner, but he's not going all in. What's holding him back, and which upcoming report could decide whether his bet pays off?",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ORCL",
-      "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
-      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:23:19 +0000",
-      "description": "Wall Street expects five tech giants to spend more on capital investments next year than the rest of the S&P 500 combined. Amazon (NASDAQ:AMZN), Alphabet (NASDAQ:GOOGL) (NASDAQ:GOOG), Microsoft (NASDAQ:MSFT), Meta Platforms (NASDAQ:META) and Oracle (NYSE:ORCL) could spend a combined $1.2...",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ORCL",
-      "title": "The AI boom brought billions in investment. Tech layoffs still surged in 2026",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-boom-brought-billions-investment-110000451.html?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 11:00:00 +0000",
-      "description": "In 2026, more than 165,000 tech employees globally got laid off, up from 2025 and 2024, data from Layoffs.fyi show.",
-      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
@@ -1261,20 +1198,20 @@
     {
       "source": "yahoo",
       "matched_ticker": "CEG",
-      "title": "Constellation Energy Stock Fell While Its Profit Rose 43%",
-      "link": "https://www.trefis.com/stock/ceg/articles/639791/constellation-energy-stock-fell-while-its-profit-rose-43/2026-12-29?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:40:43 +0000",
-      "description": "When a stock you own keeps sliding, the natural worry is that the business behind it is getting worse. With Constellation Energy, that isn't what happened. The stock closed at about $275 on Monday, Dec 28, down about 24% from a year earlier, yet the company now earns about 43% more per share than it did a year ago. The whole fall came from buyers paying less for each dollar of that profit, and that tells an owner what to watch from here.",
-      "company_mentioned_in_text": true
+      "title": "Fervo Energy Is Down 61% From Its May High. Wall Street Still Sees $29",
+      "link": "https://www.tikr.com/blog/fervo-energy-is-down-62-from-its-may-high-wall-street-still-sees-29?ref=yahoofinance&tlnk=yf-261231-q9p6v375&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:09:38 +0000",
+      "description": "Key TakeawaysFervo Energy is 61% below its May high, and analysts’ average price target has dropped to $29 from $42 in late May. On Dec.",
+      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "CEG",
-      "title": "Con Edison Stock Is Having Its Best Year Since 2014 While Constellation and NRG Sink",
-      "link": "https://247wallst.com/investing/2026/12/28/con-edison-stock-is-having-its-best-year-since-2014-while-constellation-and-nrg-sink/?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 19:02:36 +0000",
-      "description": "The AI power trade was supposed to reward Constellation and NRG, yet a quiet New York utility took the crown instead. Before you chase that rally, check what its price already assumes and what regulators just refused to give.",
-      "company_mentioned_in_text": true
+      "title": "NRG Stock Is Having Its Worst Year Since 2015, Even as a Tech Giant Talks About 2.4 GW More",
+      "link": "https://247wallst.com/investing/2026/12/31/nrg-stock-is-having-its-worst-year-since-2015-even-as-a-tech-giant-talks-about-2-4-gw-more/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 13:07:12 +0000",
+      "description": "A hyperscaler just locked in a 15-year power deal and is courting NRG for far more, yet the stock keeps sliding. Texas politics, weak power prices, and a heavy debt load all complicate what looks like a clear win.",
+      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
@@ -1302,6 +1239,24 @@
       "pubDate": "Wed, 30 Dec 2026 12:09:00 +0000",
       "description": "X-Energy's proposed nuclear project with Amazon and Vistra could expand its SMR pipeline as power demand rises.",
       "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "BWXT",
+      "title": "BWX Technologies (BWXT) Expands Buybacks, Is The Stock Fully Priced?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bwx-technologies-bwxt-expands-buybacks-180700461.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:07:00 +0000",
+      "description": "BWX Technologies (BWXT) just paired a fresh ESOP related shelf registration for about US$120.1 million of common stock with new buyback activity and a completed prior repurchase plan. BWX Technologies’ share price has pulled back over the past week, with a 7 day share price return of down 3.1% and a 1 day move of down 1.6%, even after a strong 30 day share price return of up 14.2% and fresh buyback and TRISO fuel expansion news that signal shifting sentiment around both growth potential and...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "BWXT",
+      "title": "Is BWX Technologies (BWXT) Stock Reasonable Or Getting Stretched?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bwx-technologies-bwxt-stock-reasonable-150933676.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:09:33 +0000",
+      "description": "BWX Technologies has delivered a very large 5 year share price gain, and after a sharp pullback this year the question is how well its current price lines up with the cash the business is expected to generate. With the stock now around US$136.92 at the last close, investors are asking whether that long run of returns is still grounded in its underlying cash flows. BWX Technologies has returned about 201.8% over the past 5 years, which puts a lot of weight on the idea that its future cash...",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
@@ -1360,181 +1315,190 @@
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-      "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:05:00 +0000",
-      "description": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+      "title": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027",
+      "link": "https://www.tikr.com/blog/forget-google-broadcom-is-the-real-winner-if-googles-tpus-match-nvidias-chip-volumes-in-2027?ref=yahoofinance&tlnk=yf-270101-j6ff5wxp&.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:16:33 +0000",
+      "description": "Key TakeawaysBroadcom (AVGO) supplies custom AI chips to Alphabet (GOOG), whose Google unit reportedly expects its 2027 chip production volumes to roughly match Nvidia (NVDA). Advanced Micro Devices (AMD) is also benefiting from demand for alternative AI processors.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "OpenAI's chip bet could change its IPO story",
-      "link": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:03:55 +0000",
-      "description": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalapeño. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "AVGO",
-      "title": "Prediction: Broadcom Will Become a $2 Trillion Company Again on This Date",
-      "link": "https://247wallst.com/investing/2026/12/31/prediction-broadcom-will-become-a-2-trillion-company-again-on-this-date/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:17:25 +0000",
-      "description": "Broadcom's AI chip sales are exploding, yet the stock has barely kept pace while rate hikes and export controls cloud the picture. One analyst sees a bigger prize than Wall Street does and lays out exactly what must go right.",
+      "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%",
+      "link": "https://www.fool.com/investing/2027/01/01/president-trump-sells-broadcom-stock-buy-ai-stock-soar-60/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 10:17:02 +0000",
+      "description": "Broadcom and Nvidia are benefiting from artificial intelligence spending, but Wall Street sees far more upside in Nvidia.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/30/broadcom-vs-dell-technologies-which-ai-driven-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 01:20:03 +0000",
-      "description": "Broadcom reported roughly $45 billion in annual free cash flow, while Dell Technologies' revenue rose about 72% to roughly $179 billion as AI server demand surged.",
+      "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 02:30:05 +0000",
+      "description": "Quick Read Michael Burry compared Broadcom, Marvell Technology and Google as potential beneficiaries of growing demand for custom AI chips, highlighting the competition to supply the infrastructure behind artificial intelligence. The discussion reflects a shift toward custom silicon as major...",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
-      "link": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 00:52:01 +0000",
-      "description": "If a customer has trouble paying the loan back, the chipmaker could have an even bigger problem on its hands.",
+      "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
+      "link": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-chips-as-nvidia-pushes-back-thats-more-openai-risk-for-broadcom?ref=yahoofinance&tlnk=yf-261231-7gmvh9jw&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:20:25 +0000",
+      "description": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend Oracle (ORCL) up to $15. 7 billion at a fixed 5.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Why Broadcom’s $15.7B AI Loan Deserves a Closer Look",
-      "link": "https://www.trefis.com/stock/avgo/articles/640270/broadcom-sells-ai-chips-faster-than-buyers-pay/2026-12-30?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:33:00 +0000",
-      "description": "Most people who own Broadcom picture its AI chip business simply. A big tech company orders custom chips, Broadcom ships them, and the cash comes in. Broadcom's own annual report complicates that picture. It says that in October the company agreed to lend a customer up to $15.7 billion so that customer could buy its AI racks. Broadcom can afford that loan, but its books already show sales running ahead of the cash that pays for them, and that gap is what an owner should watch now.",
+      "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:07:56 +0000",
+      "description": "Broadcom (NasdaqGS: AVGO) and Marvell are facing severe supply constraints for AI data center chips produced by TSMC. Customers are reportedly being quoted delivery lead times of up to two years for certain Broadcom and Marvell AI accelerators. The bottleneck is linked to limited high end capacity at TSMC and slower than expected expansion of advanced manufacturing facilities. The extended Broadcom AI chip wait times matter, but investors should weigh them alongside the rest of the...",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-      "link": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:50:02 +0000",
-      "description": "Broadcom is a top AI stock pick for 2027.",
+      "title": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+      "link": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 20:37:15 +0000",
+      "description": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend a customer up to $15. 7 billion to purchase OpenAI’s custom Jalapeño chips.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "VanEck Reveals 6 Stocks To Watch For 2027",
-      "link": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 05:00:00 +0000",
-      "description": "6 stocks to watch as VanEck names power AI’s biggest bottleneck in 2027, with debt costs deciding who gains.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "AVGO",
-      "title": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips",
-      "link": "https://finance.yahoo.com/technology/ai/articles/oracle-could-borrow-15-7-220739716.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 22:07:39 +0000",
-      "description": "Oracle's quarterly report describes the supplier loan, and none of it had been used by November 30.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "AVGO",
-      "title": "Oracle Is “Done With the Capital Raising” for Four Years, per Jim Lebenthal. That Takes Away the Bears’ Favorite Argument",
-      "link": "https://www.tikr.com/blog/oracle-is-done-with-the-capital-raising-for-four-years-per-jim-lebenthal-that-takes-away-the-bears-favorite-argument?ref=yahoofinance&tlnk=yf-261230-6f2g7x8m&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:50:36 +0000",
-      "description": "Key TakeawaysOracle Corporation (ORCL) says its $20 billion capital raise completes funding for its planned investment cycle through fiscal 2030, excluding debt refinancing. Broadcom (AVGO) reportedly agreed to lend Oracle up to $15.",
+      "title": "In 2028, Anthropic “Will Be Broadcom’s Largest Customer,” per Gil Luria. Broadcom’s Growth Now Rides on Two AI Labs",
+      "link": "https://www.tikr.com/blog/in-2028-anthropic-will-be-broadcoms-largest-customer-per-gil-luria-broadcoms-growth-now-rides-on-two-ai-labs?ref=yahoofinance&tlnk=yf-261231-75hrr8wq&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:26:59 +0000",
+      "description": "Key TakeawaysOracle lined up a secured loan of up to $15. 7 billion at a fixed 5.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "A “Shortage of DSP Chips” Is Credo’s Opening Against Marvell’s Estimated 60% to 70% Share",
-      "link": "https://www.tikr.com/blog/a-shortage-of-dsp-chips-is-credos-opening-against-marvells-estimated-60-to-70-share?ref=yahoofinance&tlnk=yf-261230-w9c656fg&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:36:38 +0000",
-      "description": "Key TakeawaysCredo Technology (CRDO) has an opening as shortages squeeze a high-end optical DSP market where Marvell Technology (MRVL) holds an estimated 60% to 70% share. Broadcom (AVGO) accounts for another 20% to 30% of the market, while Applied Optoelectronics (AAOI) has qualified two 1.",
+      "title": "Why Samsung Could Be the Next Big Catalyst for Broadcom Stock",
+      "link": "https://www.barchart.com/story/news/9496388/why-samsung-could-be-the-next-big-catalyst-for-broadcom-stock?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:47:58 +0000",
+      "description": "Wedbush believes Broadcom's reported Samsung packaging tests could help secure capacity for next-generation AI chips.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case",
-      "link": "https://247wallst.com/investing/2026/12/31/nvidia-stock-at-400-or-150-heres-the-bull-and-bear-case/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:47:53 +0000",
-      "description": "Nvidia posted a blowout quarter, then lost its CEO, admitted to weak internal controls and drew three federal investigators. Can a stock this beaten down still reward buyers, or is the real danger yet to arrive?",
+      "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
+      "link": "https://www.tikr.com/blog/openai-is-getting-its-own-chips-coreweave-holds-up-to-22-4-billion-of-its-contracts?ref=yahoofinance&tlnk=yf-261231-prqg257c&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:12:30 +0000",
+      "description": "Key TakeawaysBroadcom is lending OpenAI’s new landlord up to $15. 7 billion to buy Jalapeño, the chip Broadcom custom-designed with OpenAI, The Information reported.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "AVGO",
+      "title": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64531345/broadcom-marvell-ai-chip-shortage?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:45:06 +0000",
+      "description": "Some companies that order a key AI data center chip today may not get it until the end of 2028, according to research firm TrendForce.The chips clean up the signals AI servers send each other over fiber-optic cable. Only Broadcom...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "AVGO",
+      "title": "Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-may-41-130707472.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 13:07:07 +0000",
+      "description": "Oracle has had a rough year in the market, and the slide in 2026 has put a spotlight squarely on one question for investors. Is the current share price properly reflecting what the company’s cash flows can support over time, or has sentiment moved further than the underlying economics justify? Year to date the stock has fallen 43.3%, which puts a sharp reset in expectations on the table and raises the stakes for what Oracle’s cash generation can bear. Big spending commitments on AI...",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Is AMD Worth 12 Times Hewlett Packard Enterprise?",
-      "link": "https://www.trefis.com/stock/amd/articles/637725/is-amd-worth-12-times-hewlett-packard-enterprise/2026-12-31?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:15:26 +0000",
-      "description": "AMD costs about 12 times as much as Hewlett Packard Enterprise (HPE). Yet each sells about $45 billion of goods and services a year. What do you get for the other 11.",
+      "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:08:35 +0000",
+      "description": "Why this boardroom shift matters for Credo Technology Group Holding Credo Technology Group Holding (CRDO) has refreshed its board, bringing in veteran semiconductor executive David Jeffrey Richardson as an independent director while co founder Yat Tung Lam steps off the board and moves into a regional operating role. Richardson’s resume stretches from senior leadership at LSI Corporation, now part of Broadcom, to earlier roles at Intel, Altera, Chips and Technologies, and Amdahl. That mix of...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "AVGO",
+      "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
+      "link": "https://www.trefis.com/stock/nvda/articles/640688/own-nvidia-its-recovery-waits-on-trust-not-rates/2026-12-31?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 12:55:32 +0000",
+      "description": "If you own Nvidia, it's natural to blame rates for the slide since early October. Long-term rates are up for the year, and expensive growth stocks are supposed to suffer when that happens. Nvidia's own numbers don't fit that story. The stock has lost about 43% since its Oct 6 high, and all of that came from investors paying less for each dollar of profit, while the 10-year Treasury yield actually slipped. So we don't think a recovery is waiting on the Fed. It's waiting on investors to trust Nvid",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
-      "link": "https://247wallst.com/investing/2026/12/31/qualcomm-fell-13-in-3-months-two-wall-street-analysts-expect-roughly-80-gains-from-here/?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:07:44 +0000",
-      "description": "Qualcomm's phone business is shrinking fast, yet two analysts see a data center and auto pivot that could change everything. Their bet hinges on a single quarter that will test whether the story holds up.",
+      "title": "Will JPMorgan's JEPQ Hold Up When Stocks Fall?",
+      "link": "https://www.trefis.com/stock/jepq/articles/640841/will-jpmorgan-s-jepq-hold-up-when-stocks-fall/2026-12-31?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 12:35:49 +0000",
+      "description": "Many people who live off their savings hold the JPMorgan Nasdaq Equity Premium Income ETF (JEPQ), a fund that trades like a stock and holds big companies listed on the Nasdaq, the market where many tech giants trade. It is sold as an income fund. Over the past 12 months it paid out about 12.8% of today's price, so owners lean on it for steady money.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
-      "link": "https://www.trefis.com/stock/qcom/articles/640647/should-you-buy-qualcomm-stock-for-its-cash-yield/2026-12-31?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:00:15 +0000",
-      "description": "Qualcomm produces more free cash flow for its price than most companies. That is the money left after a business pays to run and equip itself. Qualcomm's came to about 5% of its market value over the past year, against 4.3% for the median S&P 500 company. A yield like that marks either a business on sale or one the market expects to shrink, so which of those is Qualcomm.",
+      "title": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
+      "link": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-geopolitical-113718696.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:37:18 +0000",
+      "description": "Recent developments in the AI chips sector have highlighted significant market dynamics, as seen in the case of Advanced Micro Devices, Inc. (AMD). A report by Hunterbrook Media raised concerns over AMD's exposure to China, leading to a considerable decline of 7.7% in the company's stock value. This incident has prompted legal scrutiny by the Rosen Law Firm investigating potential securities claims on behalf of AMD shareholders. The situation underscores how geopolitical factors and market...",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 11:06:34 +0000",
-      "description": "AMD's $8.5 Billion Data Center Business Could Be Just the Beginning as 2027 Growth Accelerates",
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+      "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 08:35:01 +0000",
+      "description": "ASML is expensive for all the right reasons.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "CGDV's Perfect Dip Record Says Less Than It Seems",
-      "link": "https://www.trefis.com/stock/cgdv/articles/639870/cgdv-etf-has-looked-like-this-before-what-happened-next/2026-12-30?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 01:09:19 +0000",
-      "description": "A fund you like that slips below its high and starts climbing back can look like a chance to add more. The Capital Group Dividend Value ETF (CGDV), a fund that trades like a stock, is there now, about 6% below its August high counting dividends. The seven earlier times it looked like this, it was higher three months later every time. But it rose in most ordinary three-month stretches too, so we think the pattern adds little, and the better question is how much of your savings should sit in this",
+      "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
+      "link": "https://www.trefis.com/stock/spy/articles/640824/roth-conversion-sweet-spot-medicare-costs-more-above-218-000/2026-12-31?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 20:15:06 +0000",
+      "description": "If you have stopped working, or will soon, and much of your savings sits in a traditional IRA, the last days of the year decide this year's Roth conversion. What moves before the year ends counts as this year's income. The common advice is to convert up to the top of your tax bracket. That is a start, but the right amount also turns on your low-income years, Medicare, and what your children would pay on an inherited IRA.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "The AI race is becoming a custom chip race",
-      "link": "https://finance.yahoo.com/video/the-ai-race-is-becoming-a-custom-chip-race-211552261.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:15:52 +0000",
-      "description": "Deirdre Bosa opens up her show, \"Deirdre Bosa Live,\" with a look at why custom artificial intelligence (AI) chips are becoming just as important as the models they power. Bosa highlights Google's (GOOG, GOOGL) Gemini 4 Neon and the moves Oracle (ORCL) and OpenAI (OPAI.PVT) are making to develop their own chips, examining how custom silicon is becoming a critical competitive advantage in the AI race.",
+      "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
+      "link": "https://www.tikr.com/blog/arista-is-up-74-in-2026-at-record-highs-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261231-pc9mqv48&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 18:36:36 +0000",
+      "description": "Key TakeawaysArista Networks is up 74. 2% in 2026 near record highs, though Cisco did even better at 80.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Analyst data reveals Wall Street’s top consensus chip stock buys for 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/analyst-data-reveals-wall-street-121839344.html?.tsrc=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:18:39 +0000",
-      "description": "Investing.com -- A screen of U.S.-listed chip stocks over $10B market cap with at least 10 covering analysts gave 23 matches. The 15 below are ranked by analyst_rec (1 = Strong Buy, 5 = Sell). The screener’s rating scale isn’t labeled, so lower means more bullish. Values are index snapshots and may lag live prices, with the last data around Dec 31, 2026.",
-      "company_mentioned_in_text": false
+      "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
+      "link": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 17:55:08 +0000",
+      "description": "A reported financing facility could hand Broadcom locked-in volume while Nvidia sits on the sidelines. But a $50 billion guarantee exposure and an unconfirmed link lurk beneath the bull case. Can the stock really deliver a 2027 breakout?",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
       "matched_ticker": "AVGO",
-      "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-      "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-205856769.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:58:56 +0000",
-      "description": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
+      "title": "How Much Does a Couple Need Invested to Live on $7,000 a Month? After Social Security, About $800,000 Split Between a Vanguard Dividend Fund and Goldman’s GPIX",
+      "link": "https://247wallst.com/personal-finance/2026/12/31/how-much-does-a-couple-need-invested-to-live-on-7000-a-month-after-social-security-about-800000-split-between-a-vanguard-dividend-fund-and-goldmans-gpix/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:54:56 +0000",
+      "description": "Social Security quietly handles nearly half of a $7,000 monthly retirement budget, but the leftover gap is where couples stumble. Two very different funds, one calm and one high-paying, each cover the other's weakness.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "TFI.PA",
+      "title": "Flughafen Zürich (SWX:FHZN) Stock Could Be 32% Overvalued On Cash Flow",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/flughafen-z-rich-swx-fhzn-231346644.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 23:13:46 +0000",
+      "description": "Flughafen Zürich shares have pulled back over the past year, which puts fresh focus on whether the current Swiss franc price still lines up with the cash the business is expected to generate. For investors, the core issue is how that recent share price drift squares with an intrinsic value estimate based on its future cash flows. Over the last 5 years the stock has returned about 30.6%, so a lot of long term value creation is already reflected in the chart and that history now sets the...",
       "company_mentioned_in_text": false
     },
     {
@@ -1584,39 +1548,30 @@
     },
     {
       "source": "yahoo",
-      "matched_ticker": "TFI.PA",
-      "title": "AFARAK GROUP SE’S 2027 FINANCIAL REPORTING CALENDAR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/afarak-group-se-2027-financial-073000540.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 07:30:00 +0000",
-      "description": "07:30 London, 09:30 Helsinki, 29 December 2026 - Afarak Group SE (\"Afarak\" or \"the Company\") (LSE: AFRK, NASDAQ: AFAGR) AFARAK GROUP SE’S 2027 FINANCIAL REPORTING CALENDAR Stock Exchange Release Afarak Group SE (\"Afarak\" or the \"Company\") will publish its financial results as follows: Full Year 2026 Results on Friday 26 February 2027Annual Report 2026 during the week commencing 22 March 2027Report for six months ending 30 June on Friday 13 August 2027 The Company's Annual General Meeting is sche",
-      "company_mentioned_in_text": false
+      "matched_ticker": "QCOM",
+      "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
+      "link": "https://247wallst.com/investing/2026/12/31/inflation-protected-treasuries-now-yield-more-than-ibm-and-qualcomm-before-inflation-is-even-factored-in/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:47:35 +0000",
+      "description": "A government-backed bond now out-earns two blue-chip tech dividend payers before inflation even enters the math. But one payout has trailed prices for years, the other leans on a risky pivot, and taxes can quietly rewrite the winner.",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
-      "matched_ticker": "TFI.PA",
-      "title": "SQM (NYSE:SQM) Stock Sees Modest Fair Value Cut As Lithium Price Caution Hits Targets",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sqm-nyse-sqm-stock-sees-042109259.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 04:21:09 +0000",
-      "description": "The latest update for Sociedad Química y Minera de Chile trims the Fair Value estimate from about US$73.99 to about US$70.07, signaling a modest reset to the modelled price target range. Recent analyst commentary links these lower targets to more cautious lithium price assumptions and reduced revenue growth expectations, even as views on long term projects remain constructive. In the sections that follow, you will see how this evolving narrative shapes the way investors may think about...",
-      "company_mentioned_in_text": false
+      "matched_ticker": "QCOM",
+      "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/31/qualcomm-vs-western-digital-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:33:01 +0000",
+      "description": "Western Digital's cloud end market accounted for about 89% of net revenue in its latest annual report.",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
-      "matched_ticker": "TFI.PA",
-      "title": "Sat Out Van Lanschot Kempen (ENXTAM:VLK)'s Rally? Here Is What Holders Saw",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sat-van-lanschot-kempen-enxtam-030820499.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 03:08:20 +0000",
-      "description": "If you only glanced at Van Lanschot Kempen headlines this year, the earnings momentum and insider share purchases might not have seemed dramatic enough to move the needle. Investors who held Van Lanschot Kempen from the start of the year are up 23.2%, including dividends. If you were weighing up that decision back on 1 January, with analysts split between bullish digital expansion and pressure from fintech and regulation, what exactly in the record might have helped you judge that risk? If...",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "TFI.PA",
-      "title": "Naturgy (BME:NTGY) Stock Gets Fair Value Bump As Analysts Send Mixed Signals",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/naturgy-bme-ntgy-stock-gets-010623447.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 01:06:23 +0000",
-      "description": "The recent lift in the price target to €35 for Naturgy Energy Group sits above the updated fair value estimate of €32.09 per share, which puts the current analyst debate into sharper focus. Some firms, including JPMorgan with its Overweight rating, highlight this higher target as evidence that the stock could justify more optimistic expectations, while others are trimming conviction and stepping back from high conviction lists. As you read on, you will see how to track these shifting views...",
-      "company_mentioned_in_text": false
+      "matched_ticker": "QCOM",
+      "title": "Qualcomm vs. Ingredion: Which Dividend Stock Pays You More in 10 Years?",
+      "link": "https://www.tikr.com/blog/qualcomm-vs-ingredion-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261231-gmfg4ppg&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 13:08:58 +0000",
+      "description": "Key TakeawaysQualcomm yields 2. 3% and Ingredion yields 3.",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
@@ -1702,29 +1657,20 @@
     {
       "source": "yahoo",
       "matched_ticker": "QCOM",
-      "title": "QUALCOMM Incorporated (QCOM) is Attracting Investor Attention: Here is What You Should Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-incorporated-qcom-attracting-investor-130006813.html?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:00:06 +0000",
-      "description": "Qualcomm (QCOM) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-      "company_mentioned_in_text": true
+      "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+      "link": "https://www.tikr.com/blog/apple-will-reportedly-pay-samsung-about-30-more-for-phone-dram-so-much-for-cheap-chinese-memory-rescuing-apple?ref=yahoofinance&tlnk=yf-261231-m44pfm6w&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 17:07:21 +0000",
+      "description": "Key TakeawaysApple has reportedly agreed to pay Samsung about 30% more for mobile DRAM, according to research firm Sigmaintell. The report cuts against this week’s worry that cheaper Chinese memory would undercut phone-memory prices, the fear that pushed SK hynix down.",
+      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
       "matched_ticker": "QCOM",
-      "title": "Qualcomm Stock Underperformed. Here’s What Analysts Predict for 2027.",
-      "link": "https://www.barchart.com/story/news/9463311/qualcomm-stock-underperformed-heres-what-analysts-predict-for-2027?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:15:03 +0000",
-      "description": "For Qualcomm, the expanding opportunities in automotive, IoT, artificial intelligence (AI), and data-center computing provide a solid base for long-term growth.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "QCOM",
-      "title": "NXPI vs QCOM: value and growth compared",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nxpi-vs-qcom-value-growth-191321912.html?.tsrc=rss",
-      "pubDate": "Mon, 28 Dec 2026 19:13:21 +0000",
-      "description": "Investing.com -- Qualcomm Incorporated (QCOM) screens as the cheaper stock, while NXP Semiconductors NV (NXPI) is the faster grower. The value gap is wide on trailing numbers and nearly disappears on forward P/E. Prices are as of Dec 28, 2026, 1:41 PM EST. Multiples carry the dates shown.",
-      "company_mentioned_in_text": true
+      "title": "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally",
+      "link": "https://beincrypto.com/moderna-stock-best-sp-500-winner/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 16:10:27 +0000",
+      "description": "Moderna stock rose 781% in 2026 alone, the best in the S&P 500. See what past winners did the following year.",
+      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
@@ -1742,6 +1688,15 @@
       "link": "https://www.trefis.com/stock/amd/articles/637725/is-amd-worth-12-times-hewlett-packard-enterprise/2026-12-31?.tsrc=rss",
       "pubDate": "Thu, 31 Dec 2026 12:15:26 +0000",
       "description": "AMD costs about 12 times as much as Hewlett Packard Enterprise (HPE). Yet each sells about $45 billion of goods and services a year. What do you get for the other 11.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "QCOM",
+      "title": "Intel Faces PC Market Weakness: Can AI PCs Drive a Recovery?",
+      "link": "https://finance.yahoo.com/technology/articles/intel-faces-pc-market-weakness-121300618.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 12:13:00 +0000",
+      "description": "INTC's AI PC revenues rise 35% as its client business weakened. Can growing adoption counter a shrinking PC market and a steep fourth-quarter decline?",
       "company_mentioned_in_text": false
     },
     {
@@ -1773,30 +1728,102 @@
     },
     {
       "source": "yahoo",
-      "matched_ticker": "QCOM",
-      "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
-      "link": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=yahoofinance&tlnk=yf-261229-wrhxj3m8&.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 18:50:28 +0000",
-      "description": "Key TakeawaysArm Holdings is down 59% from its June high as the AI chip trade unwound, a steeper fall than Nvidia’s or Qualcomm’s. Revenue still grew 27% in the September quarter, but weak smartphone royalties and a short seller’s claims about SoftBank Group’s role in Arm’s revenue added to the pressure.",
+      "matched_ticker": "ASML",
+      "title": "Prediction: Here's What ASML Stock Will Be Worth in 5 Years, Now That Its 2030 Sales Forecast Is Within Reach",
+      "link": "https://www.fool.com/investing/2027/01/01/prediction-here-s-what-asml-stock-will-be-worth-in-5-years-now-that-its-2030-sales-forecast-is-within-reach/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:11:02 +0000",
+      "description": "Even if the chip equipment specialist far exceeds management's most optimistic expectations for 2030, investors could see fairly modest returns.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
-      "matched_ticker": "QCOM",
-      "title": "XPeng Rises 5% on Turing AI Chip Pact That Pushes “Beyond Passenger Vehicles”",
-      "link": "https://www.tikr.com/blog/xpeng-rises-5-on-turing-ai-chip-pact-that-pushes-beyond-passenger-vehicles?ref=yahoofinance&tlnk=yf-261229-48fxgq6m&.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 15:11:47 +0000",
-      "description": "Key TakeawaysXPeng rose 5% after its chip arm signed a deal to put its Turing AI chip in self-driving trucks and industrial machines. NIO and Li Auto rose too with no news, so much of the jump looks like a China EV bounce.",
+      "matched_ticker": "ASML",
+      "title": "ASML (NasdaqGS:ASML) Stock Looks To Trade At A Premium As Shares Rose 97%",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/asml-nasdaqgs-asml-stock-looks-100652535.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 10:06:52 +0000",
+      "description": "ASML Holding has ridden a powerful multi year upswing as chipmakers race to secure advanced lithography gear, which puts the focus squarely on whether the current share price lines up with the cash the business is expected to generate. With the stock recently around US$1,354, the real question for investors is how those cash flows stack up against what the market is now paying. Over the past 3 years the stock has returned about 97.3%, so a lot of future cash generation is already being...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ASML",
+      "title": "Why Is ASML Holding (NasdaqGS:ASML) In Focus After A $7 Billion Order?",
+      "link": "https://finance.yahoo.com/technology/articles/why-asml-holding-nasdaqgs-asml-091025161.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 09:10:25 +0000",
+      "description": "ASML Holding (NasdaqGS:ASML) received a nearly US$7b order from SK hynix for advanced chipmaking tools to expand AI memory production. SK hynix plans to use the new ASML equipment to support high bandwidth memory output for AI data center customers. US export controls are limiting shipments of certain ASML machines to China while Chinese chipmakers continue to depend on its lithography systems. The SK hynix deal and fresh US export limits on ASML shipments to China matter, but investors...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ASML",
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+      "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 08:35:01 +0000",
+      "description": "ASML is expensive for all the right reasons.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ASML",
+      "title": "ASML Holding (ASML), What Is Behind The Fresh Attention?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-behind-fresh-081053869.html?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 08:10:53 +0000",
+      "description": "ASML Holding (NasdaqGS:ASML) has been drawing fresh attention after recent share price moves, with the stock closing at US$1,354.29 as investors reassess its long term semiconductor equipment story. Recent trading tells a mixed story for ASML Holding. The share price has eased 27.47% over the past 90 days despite a 16.37% year to date share price gain, while long term total shareholder returns of 27.25% over one year and 97.31% over three years point to momentum built over time rather than in...",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ASML",
+      "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
+      "link": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 22:36:28 +0000",
+      "description": "Key TakeawaysPresident Trump is letting a bill that bars licenses for the most powerful AI chips to China become law without his signature. It takes effect Jan.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
-      "matched_ticker": "QCOM",
-      "title": "Apple Stock At $344: What If China Hits Back?",
-      "link": "https://www.trefis.com/stock/aapl/articles/639488/apple-stock-at-344-what-if-china-hits-back/2026-12-29?.tsrc=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:50:39 +0000",
-      "description": "If you own Apple stock, you own a big business in China. Apple sells $82 billion a year in Greater China, 17% of all its sales. Now China has promised to hit back at a new US law on AI chips. Could Apple be the target.",
-      "company_mentioned_in_text": false
+      "matched_ticker": "ASML",
+      "title": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
+      "link": "https://www.barchart.com/story/news/9497970/sk-hynix-just-agreed-to-buy-7-billion-of-asml-equipment-to-boost-ai-chip-output-why-i-see-this-as-a-major-sign-of-confidence?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 19:41:44 +0000",
+      "description": "SK hynix agreed to buy €6.53 billion, or about $6.94 billion, of ASML lithography scanners, with deliveries running through Dec. 31, 2028, to boost AI memory output.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ASML",
+      "title": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
+      "link": "https://247wallst.com/investing/2026/12/31/sk-hynix-just-ordered-another-6-9-billion-of-asml-machines/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 17:13:10 +0000",
+      "description": "ASML just landed a second giant memory order, yet its stock slid and sits far below its June peak. A looming rule change in Washington may matter more than any chip tool SK Hynix buys, and the clock runs out on Jan. 1.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ASML",
+      "title": "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
+      "link": "https://www.tikr.com/blog/lam-research-is-up-3-in-2026-and-asml-41-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-6r92q5qp&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:09:52 +0000",
+      "description": "Key TakeawaysLam Research is up 3% in 2026 and ASML is up 41%, after both fell from their June 30 peaks on AI spending worries and a China export bill. Analysts see Lam’s revenue growing 53% in its fiscal year ending June 2027, yet it trades at 18x forward earnings, below its five-year average of 24x.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ASML",
+      "title": "Applied Materials vs. ASML: Which Chip Hardware Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/31/applied-materials-vs-asml-which-chip-hardware-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 13:49:48 +0000",
+      "description": "Applied Materials logged $34.4 billion in revenue over the 12 months to Oct. 25, 2026, while ASML reported $41.8 billion for the 12 months to Sept. 30, 2026.",
+      "company_mentioned_in_text": true
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "ASML",
+      "title": "ASML Holding N.V. (ASML) Is a Trending Stock: Facts to Know Before Betting on It",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-n-v-asml-130005795.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 13:00:05 +0000",
+      "description": "Zacks.com users have recently been watching ASML (ASML) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
+      "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
@@ -1872,111 +1899,66 @@
     },
     {
       "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
-      "link": "https://www.fool.com/investing/2026/12/30/sk-hynix-s-usd7-billion-asml-deal-raises-the-stakes-for-micron-as-ai-memory-race-intensifies/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:59:34 +0000",
-      "description": "The bigger question is which of these companies will turn this spending into sustained earnings growth.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-meet-top-5-194738864.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:47:38 +0000",
-      "description": "Philippe Laffont’s hedge fund tripled the number of shares it owned in Elon Musk’s electric carmaker in the third quarter of 2026. It also bought nearly 900,000 more shares of Musk’s rocket company. So how did the rocket company make hedge funds’ Top 30 while the carmaker fell out? Each fund counts once per stock. […]",
+      "matched_ticker": "SNDK",
+      "title": "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/?.tsrc=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:11:02 +0000",
+      "description": "Micron and Sandisk are riding the wave of AI-driven memory demand, but shifting industry dynamics and differing competitive strengths could determine which stock comes out ahead in 2027.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "How Much ASML Do You Really Get Through 3 ETFs?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/much-asml-really-3-etfs-180755467.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:07:55 +0000",
-      "description": "You can own ASML directly and let one company drive a big slice of your results, or you can hold it through a fund that spreads that impact across many businesses. ASML’s share price has been more volatile than the Dutch market over the past three months, and Simply Wall St also flags big geopolitical risks around China and the US. An exchange traded fund that holds ASML alongside other holdings limits how much those specific issues affect your overall portfolio, and limits the upside from...",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "‘Its Shares Could Rebound the Most in the Sector,’ Says Shinhan’s Kim Hyung-tae. SK Hynix Has Fallen 30% Since July. Here’s What It Means for a 60-Year-Old With $150,000 in SK Hynix",
-      "link": "https://247wallst.com/investing/2026/12/30/its-shares-could-rebound-the-most-in-the-sector-says-shinhans-kim-hyung-tae-sk-hynix-has-fallen-30-since-july-heres-what-it-means-for-a-60-year-old-with-150000-in-sk-hynix/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 15:54:20 +0000",
-      "description": "A Shinhan analyst says SK Hynix could bounce harder than any memory rival, but only if the company delivers on one specific promise. For investors nearing retirement, the stakes of waiting on it are steep.",
+      "matched_ticker": "SNDK",
+      "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
+      "link": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 22:36:28 +0000",
+      "description": "Key TakeawaysPresident Trump is letting a bill that bars licenses for the most powerful AI chips to China become law without his signature. It takes effect Jan.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "SK Hynix Sends a $7 Billion Signal to ASML Stock Investors",
-      "link": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-sends-7-billion-152739241.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 15:27:39 +0000",
-      "description": "ASML secures a major victory amid mounting China concerns.",
+      "matched_ticker": "SNDK",
+      "title": "Sandisk to Report Second Quarter Fiscal Year 2027 Results on January 28, 2027",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-report-second-quarter-fiscal-213000182.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:30:00 +0000",
+      "description": "MILPITAS, Calif., December 31, 2026--Sandisk Corporation (NASDAQ: SNDK) announced today that it will hold its fiscal second quarter earnings conference call on Thursday, January 28, 2027, at 1:30 p.m. Pacific Time.",
       "company_mentioned_in_text": true
     },
     {
       "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "Trump Refused to Sign the Chip Bill—Why That Quiet Move Has Me Buying ASML Now",
-      "link": "https://247wallst.com/investing/2026/12/30/trump-refused-to-sign-the-chip-bill-why-that-quiet-move-has-me-buying-asml-now/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 15:27:21 +0000",
-      "description": "Congress voted 331-0 for tougher chip export rules, yet the president withheld his signature. One investor sees that silence as a signal and keeps adding to a single semiconductor stock while rivals carry far more China exposure.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "ASML Lands $6.94 Billion Chip Equipment Deal From SK Hynix",
-      "link": "https://finance.yahoo.com/technology/articles/asml-lands-6-94-billion-152611254.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 15:26:11 +0000",
-      "description": "The South Korean memory chipmaker is expanding production to meet growing AI demand.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
-      "link": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 15:21:20 +0000",
-      "description": "SK Hynix is spending billions on ASML machines as the AI memory race heats up.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "TSMC Is Up 13% in 2026 Despite a Late-Year Slide. The Chip Stock Correction “Now Looks Complete,” per Mike Wilson",
-      "link": "https://www.tikr.com/blog/tsmc-is-up-13-in-2026-despite-a-late-year-slide-the-chip-stock-correction-now-looks-complete-per-mike-wilson?ref=yahoofinance&tlnk=yf-261230-m6f95v36&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 13:51:03 +0000",
-      "description": "Key TakeawaysTSMC stock is up 13% in 2026 but sits 30% below its October high, and it has trailed ASML and Micron after a fall that hit the whole chip group. Demand hasn’t cracked: November revenue rose 63.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "MP Materials Stock Is Up $8 On China's Threat. What Would A Rare Earth Ban Really Pay?",
-      "link": "https://www.trefis.com/stock/mp/articles/637988/mp-materials-stock-and-china-s-threat-what-would-a-rare-earth-ban-really-pay/2026-12-30?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 13:50:19 +0000",
-      "description": "China may stop selling rare earths, the metals in the magnets in your car and phone. If it does, who gets paid more? Investors are betting on MP Materials, which runs a rare earth mine in California. Its stock has gone from $35.11 on December 18 to $42.77 on Tuesday, December 29.",
+      "matched_ticker": "SNDK",
+      "title": "Here's Why Sandisk Could Have the Most Upside of Any Stock in the Market in 2027",
+      "link": "https://www.fool.com/investing/2026/12/31/here-s-why-sandisk-could-have-the-most-upside-of-any-stock-in-the-market-in-2027/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:33:01 +0000",
+      "description": "The memory and data storage product specialist delivered some of Wall Street's biggest gains this year, but next year could be even better.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway",
-      "link": "https://247wallst.com/investing/2026/12/30/tsmc-could-spend-85-billion-in-2027-and-chip-equipment-stocks-are-crashing-anyway/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 13:22:32 +0000",
-      "description": "TSMC's own CEO joked that his toolmakers failed to deliver enough equipment, and a report now hints at a spending surge to fix it. So why are Lam, Applied and KLA bleeding while their customer's budget balloons?",
+      "matched_ticker": "SNDK",
+      "title": "SanDisk Was One of 2026’s Best Stocks. Our Model Sees 51% More Upside",
+      "link": "https://247wallst.com/investing/2026/12/31/sandisk-was-one-of-2026s-best-stocks-our-model-sees-51-more-upside/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:03:52 +0000",
+      "description": "SanDisk posted record revenue and still watched a 30% selloff drag shares far below their peak. Now the stock trades at a strikingly low multiple of forward earnings, and the market seems convinced the good times are about to end.",
       "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
-      "matched_ticker": "ASML",
-      "title": "Everyone Is Investing in NVIDIA. Washington Just Put Another AI Giant’s €3.3 Billion Service Business in the Spotlight",
-      "link": "https://247wallst.com/investing/2026/12/30/everyone-is-investing-in-nvidia-washington-just-put-another-ai-giants-e3-3-billion-service-business-in-the-spotlight/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 13:03:53 +0000",
-      "description": "Trump let a unanimous export bill become law without his signature, and it reaches beyond chips into servicing machines already running in China. One quiet revenue stream at ASML now sits in the crosshairs, and nobody can say how big the exposed slice is.",
-      "company_mentioned_in_text": true
+      "matched_ticker": "SNDK",
+      "title": "Sandisk Soared This Year Before Dropping 70%. Here’s Why It Could Start Climbing Again in 2027.",
+      "link": "https://www.fool.com/investing/2026/12/31/sandisk-soared-this-year-before-dropping-70-heres-why-it-could-start-climbing-again-in-2027/?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:10:01 +0000",
+      "description": "With the AI hype dying down, the memory chip maker now looks fairly priced.",
+      "company_mentioned_in_text": false
+    },
+    {
+      "source": "yahoo",
+      "matched_ticker": "SNDK",
+      "title": "Block and MillerKnoll have been highlighted as Zacks Bull and Bear of the Day",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/block-millerknoll-highlighted-zacks-bull-132800473.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 13:28:00 +0000",
+      "description": "Block and MillerKnoll have been highlighted as Zacks Bull and Bear of the Day",
+      "company_mentioned_in_text": false
     },
     {
       "source": "yahoo",
@@ -2017,46 +1999,10 @@
     {
       "source": "yahoo",
       "matched_ticker": "SNDK",
-      "title": "SanDisk (SNDK) Generated 44% of Sales From Data Centers, Up From 12% a Year Earlier",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-generated-44-sales-194150067.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:41:50 +0000",
-      "description": "SanDisk Corporation (NASDAQ:SNDK) takes eighth place among the 10 newcomers to hedge funds’ Top 30 heading into 2027. A stock could lose hedge fund holders over the summer and still count as a newcomer in September. Five of the ten stocks that joined hedge funds’ Top 30 did just that. All five had been outside […]",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "SNDK",
-      "title": "2 Stocks to Buy Before They Soar in 2027",
-      "link": "https://www.fool.com/investing/2026/12/30/2-stocks-to-buy-before-they-soar-in-2027/?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:20:02 +0000",
-      "description": "The market's pricing and what Sandisk and Micron's management teams are saying are at odds.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "SNDK",
-      "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
-      "link": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:11:53 +0000",
-      "description": "The AI trade could get ugly in 2027, according to Future Standard chief market strategist Troy Gayeski.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "SNDK",
-      "title": "SK hynix vs. Sandisk: Which Memory Stock Is the Better Buy Now?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-vs-sandisk-memory-165700475.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 16:57:00 +0000",
-      "description": "SKHY and SNDK face surging AI memory demand and cyclical risks, but their product mix and customer deals reveal different paths to growth.",
-      "company_mentioned_in_text": true
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "SNDK",
-      "title": "TrendForce Sees NAND Prices Falling 3% to 8% and a 2027 Oversupply. Sandisk Feels It Before Micron’s AI Memory Does",
-      "link": "https://www.tikr.com/blog/trendforce-sees-nand-prices-falling-3-to-8-and-a-2027-oversupply-sandisk-feels-it-before-microns-ai-memory-does?ref=yahoofinance&tlnk=yf-261230-g6hhqw7m&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 16:11:38 +0000",
-      "description": "Key TakeawaysTrendForce expects NAND contract prices to fall 3% to 8% in the first quarter of 2027 and sees an oversupply that year, while DRAM prices keep rising. Sandisk, a pure flash maker, gets more than half its revenue from the PC, phone and consumer storage where prices are expected to fall.",
+      "title": "Opinion: Hyperscalers and SpaceX Leave Memory “in a Good Place by the Second Half of Next Year,” per Matt Bryson",
+      "link": "https://www.tikr.com/blog/opinion-hyperscalers-and-spacex-leave-memory-in-a-good-place-by-the-second-half-of-next-year-per-matt-bryson?ref=yahoofinance&tlnk=yf-261231-88pm3jgx&.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:37:59 +0000",
+      "description": "Key TakeawaysWedbush analyst Matt Bryson said US cloud giants, AI model builders and SpaceX should leave memory makers in good shape by the second half of 2027, if AI demand holds. Micron’s figures back that timeline: about 80% of its fiscal 2027 volume is already committed, and analysts expect revenue to more than double in fiscal 2027.",
       "company_mentioned_in_text": false
     },
     {
@@ -2071,28 +2017,10 @@
     {
       "source": "yahoo",
       "matched_ticker": "SNDK",
-      "title": "How Lam Research (LRCX) Made Hedge Funds’ Top 30 Despite Losing 17 Holders in Q3",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-made-hedge-194051867.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:40:51 +0000",
-      "description": "Lam Research Corporation (NASDAQ:LRCX) ranks seventh among the 10 newcomers to hedge funds’ Top 30 heading into 2027. Philippe Laffont’s hedge fund tripled the number of shares it held in Elon Musk’s electric carmaker in the third quarter of 2026. It also added almost 900,000 shares of his rocket company. Neither purchase added a hedge […]",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "SNDK",
-      "title": "NetApp Is Up 93% in 2026: Take Profits, or Buy More?",
-      "link": "https://www.tikr.com/blog/netapp-is-up-87-in-2026-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-869fw7rh&.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 17:50:52 +0000",
-      "description": "Key TakeawaysNetApp stock is up 93% in 2026 as revenue growth climbed from 4% in February’s report to 35% in December’s, and management raised its fiscal 2027 outlook twice. Higher flash prices did much of the work, so suppliers like Sandisk are keeping more of the AI-storage profit than NetApp is.",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "SNDK",
-      "title": "Jim Cramer Backs Micron, but Dan Ives Says Memory Stocks Are ‘Guilty Until Proven Innocent.’ My Take on Where MU Stock Goes From Here.",
-      "link": "https://www.barchart.com/story/news/9481823/jim-cramer-backs-micron-but-dan-ives-says-memory-stocks-are-guilty-until-proven-innocent-my-take-on-where-mu-stock-goes-from-here?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 16:46:43 +0000",
-      "description": "Cramer is right that Micron looks strong for 2027, but Ives has a point about 2028 and beyond, so I'd hold MU and only add if big tech keeps raising AI spending.",
+      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+      "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:55:36 +0000",
+      "description": "Memory stocks like Micron led the AI trade for nearly all of the year until cybersecurity names caught up with one session to go.",
       "company_mentioned_in_text": false
     },
     {
@@ -2134,23 +2062,28 @@
     {
       "source": "yahoo",
       "matched_ticker": "SNDK",
-      "title": "2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-crushing-p-190000803.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:00:00 +0000",
-      "description": "AI-driven demand has propelled Micron and SanDisk higher in 2026. Can strong earnings, tight supply and rising memory demand sustain their rally in 2027?",
-      "company_mentioned_in_text": false
-    },
-    {
-      "source": "yahoo",
-      "matched_ticker": "SNDK",
-      "title": "5 Hedge Fund Favorites With the Most Upside if They Return to Their 2026 Highs in 2027",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-hedge-fund-favorites-most-185903261.html?.tsrc=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:59:03 +0000",
-      "description": "Four of these five hedge fund favorites could double in 2027 from their December 22 closing prices and still fall short of their 2026 highs. One could triple and still leave investors who bought at the peak with a loss. All four peaked in June’s last seven trading days. Suppose you invested $10,000 in each […]",
+      "title": "BC-Most Active Stocks",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153016253.html?.tsrc=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:30:16 +0000",
+      "description": "NEW YORK (AP) — prices for the Nasdaq composite, NYSE and NYSE American listed most active stocks. Nasdaq most active stocks:Stock Name Volume High Low Last Change  HUACHEN AI PKG MGMT TECHN.",
       "company_mentioned_in_text": false
     }
   ],
   "macro_candidates": [
+    {
+      "source": "patria",
+      "title": "Perly týdne: Fed se o trhy nezajímá, možnosti AI jsou stále převážně nevyužity",
+      "link": "http://www.patria.cz/zpravodajstvi/7497357/perly-tydne-fed-se-o-trhy-nezajima-moznosti-ai-jsou-stale-prevazne-nevyuzity.html",
+      "pubDate": "Fri, 01 Jan 2027 11:11:00 +0100",
+      "description": "Warren Pies ze 3Fourteen Research si myslí, že americká centrální banka ještě nedosáhla vrcholu ve své jestřábovosti. Brett Winton z ARK Investment Management to vidí na mohutný růst hodnoty některých technologických společností."
+    },
+    {
+      "source": "patria",
+      "title": "Bostic: Fed by měl radši chybovat přílišným utažením",
+      "link": "http://www.patria.cz/zpravodajstvi/7490972/bostic-fed-by-mel-radsi-chybovat-prilisnym-utazenim.html",
+      "pubDate": "Thu, 31 Dec 2026 15:50:00 +0100",
+      "description": "Americká centrální banka má před sebou stále kus práce. I poslední data ukazují, že  inflační problém přetrvává, a naopak neexistuje problém se zaměstnaností."
+    },
     {
       "source": "patria",
       "title": "Zlato ztratilo lesk. Válka a jestřábí Fed letos ukončily jeho rally",
@@ -2206,13 +2139,6 @@
       "link": "http://www.patria.cz/zpravodajstvi/7492656/spacex-hodla-vybudovat-na-mesici-internetovou-sit.html",
       "pubDate": "Wed, 30 Dec 2026 08:18:00 +0100",
       "description": "Americká společnost SpaceX miliardáře Elona Muska chce vybudovat vlastní internetovou síť pro Měsíc, kterou již nyní nazvala Lunarlink. Firma v pondělí požádala americkou Federální komisi pro spoje (FCC) o povolení vypustit a provozovat soustavu družic, která má zajistit vysokokapacitní spojení jak pro měsíční povrch, tak pro kosmické lodě cestující mezi Měsícem a Zemí, informovala dnes agentura Reuters."
-    },
-    {
-      "source": "patria",
-      "title": "Akcie se zelenají navzdory geopolitickému napětí. Kofola prodává Studenac, trhy čekají na Fed",
-      "link": "http://www.patria.cz/zpravodajstvi/7492601/akcie-se-zelenaji-navzdory-geopolitickemu-napeti-kofola-prodava-studenac-trhy-cekaji-na-fed.html",
-      "pubDate": "Tue, 29 Dec 2026 08:38:00 +0100",
-      "description": "Akciové trhy vstupují do závěrečných obchodních dnů roku s mírným optimismem navzdory přetrvávajícím geopolitickým rizikům a americkým omezením vývozu čipů do Číny."
     }
   ]
 }
